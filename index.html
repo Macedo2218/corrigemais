@@ -8,29 +8,19 @@
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#f0f4f8;color:#1e293b;min-height:100vh}
-
-/* NAV */
 nav{background:#1e3a5f;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:52px;position:sticky;top:0;z-index:50;box-shadow:0 2px 8px rgba(0,0,0,.18)}
 .nav-brand{display:flex;align-items:center;gap:10px}
 .nav-name{font-weight:800;font-size:17px;color:#fff;letter-spacing:-.3px}
 .nav-badge{background:#3b82f6;color:#fff;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px}
 .nav-links{display:flex;gap:20px;font-size:12px;color:#93c5fd}
 .nav-links .active{color:#fff;font-weight:600}
-
-/* TAXA BANNER */
-.taxa-banner{background:#fff;border-bottom:1px solid #e2e8f0;padding:8px 24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:11px}
-.taxa-item{display:flex;align-items:center;gap:5px;color:#475569}
+.taxa-banner{background:#fff;border-bottom:1px solid #e2e8f0;padding:8px 24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:11px;min-height:36px}
+.taxa-item{display:flex;align-items:center;gap:4px;color:#475569}
 .taxa-val{font-weight:700;color:#1e3a5f;font-size:12px}
 .taxa-live{width:7px;height:7px;background:#22c55e;border-radius:50%;display:inline-block;animation:pulse 2s infinite}
-.taxa-loading{color:#94a3b8;font-style:italic}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.6;transform:scale(1.3)}}
 .taxa-updated{color:#94a3b8;font-size:10px;margin-left:auto}
-.taxa-erro{color:#ef4444;font-size:11px}
-
-/* LAYOUT */
-main{max-width:700px;margin:0 auto;padding:36px 18px 80px}
-
-/* STEPS */
+main{max-width:760px;margin:0 auto;padding:36px 18px 80px}
 .steps{display:flex;align-items:center;justify-content:center;margin-bottom:32px}
 .step-item{display:flex;align-items:center}
 .step-col{display:flex;flex-direction:column;align-items:center}
@@ -41,35 +31,30 @@ main{max-width:700px;margin:0 auto;padding:36px 18px 80px}
 .step-label.active{color:#1e3a5f;font-weight:700}
 .step-line{width:56px;height:2px;background:#e2e8f0;margin:0 4px;margin-bottom:18px;transition:background .3s}
 .step-line.done{background:#22c55e}
-
-/* CARDS */
 .card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;box-shadow:0 1px 4px rgba(0,0,0,.05)}
 .card-body{padding:20px}
-
-/* BUTTONS */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:11px;font-size:14px;font-weight:600;cursor:pointer;border:none;transition:all .2s;font-family:inherit}
 .btn-primary{background:#1e3a5f;color:#fff;width:100%;box-shadow:0 4px 14px rgba(30,58,95,.2)}
 .btn-primary:hover:not(:disabled){background:#162d4a}
 .btn-primary:disabled{background:#cbd5e1;color:#94a3b8;box-shadow:none;cursor:not-allowed}
 .btn-secondary{background:#fff;color:#475569;border:1px solid #e2e8f0}
 .btn-secondary:hover{background:#f8fafc}
+.btn-danger{background:#fef2f2;color:#dc2626;border:1px solid #fecaca}
+.btn-danger:hover{background:#fee2e2}
+.btn-sm{padding:5px 10px;font-size:12px;border-radius:7px}
 .btn-row{display:flex;gap:12px}
 .btn-row .btn-secondary{flex-shrink:0}
 .btn-row .btn-primary{flex:1}
-
-/* FORMS */
 label.fl{display:block;font-size:12px;font-weight:700;color:#374151;margin-bottom:4px}
 label.fl .req{color:#ef4444}
-input[type=text],input[type=number],input[type=date],select,textarea{width:100%;padding:9px 12px;border:1px solid #d1d5db;border-radius:9px;font-size:13px;font-family:inherit;color:#1e293b;background:#fff;outline:none;transition:border .2s,box-shadow .2s}
+input[type=text],input[type=number],input[type=date],select,textarea{width:100%;padding:8px 11px;border:1px solid #d1d5db;border-radius:9px;font-size:13px;font-family:inherit;color:#1e293b;background:#fff;outline:none;transition:border .2s,box-shadow .2s}
 input:focus,select:focus,textarea:focus{border-color:#1e3a5f;box-shadow:0 0 0 3px rgba(30,58,95,.1)}
-textarea{resize:vertical}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.grid2 .s2{grid-column:1/-1}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.grid4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px}
+.s2{grid-column:1/-1}
 .fhint{font-size:11px;color:#94a3b8;margin-top:3px}
 .fhint.live{color:#16a34a;font-weight:600}
-.fhint.erro{color:#ef4444}
-
-/* BADGES */
 .badge{display:inline-flex;align-items:center;padding:3px 9px;border-radius:6px;font-size:11px;font-weight:600;border:1px solid}
 .bd-blue{background:#eff6ff;color:#1d4ed8;border-color:#bfdbfe}
 .bd-green{background:#f0fdf4;color:#15803d;border-color:#bbf7d0}
@@ -77,49 +62,22 @@ textarea{resize:vertical}
 .bd-gray{background:#f8fafc;color:#475569;border-color:#e2e8f0}
 .bd-red{background:#fef2f2;color:#b91c1c;border-color:#fecaca}
 .bd-navy{background:#eff6ff;color:#1e3a5f;border-color:#bfdbfe}
-
-/* ALERTS */
 .alert{padding:13px 15px;border-radius:11px;font-size:13px;margin-bottom:16px;border:1px solid;line-height:1.5}
 .al-amber{background:#fffbeb;border-color:#fde68a;color:#92400e}
 .al-red{background:#fef2f2;border-color:#fecaca;color:#991b1b}
 .al-blue{background:#eff6ff;border-color:#bfdbfe;color:#1e40af}
 .al-green{background:#f0fdf4;border-color:#bbf7d0;color:#15803d}
-
-/* METRICS */
-.metrics-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
-.mc{border:1px solid #e2e8f0;border-radius:12px;padding:14px 16px;background:#fff}
-.mc.blue{background:#eff6ff;border-color:#bfdbfe}
-.mc.amber{background:#fffbeb;border-color:#fde68a}
-.mc.green{background:#f0fdf4;border-color:#bbf7d0}
-.mc-label{font-size:10px;color:#64748b;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px}
-.mc-val{font-size:18px;font-weight:800;color:#1e293b}
-.mc.blue .mc-val{color:#1d4ed8}
-.mc.amber .mc-val{color:#b45309}
-.mc.green .mc-val{color:#15803d}
-.mc-sub{font-size:11px;color:#94a3b8;margin-top:2px}
-
-/* TOTAL BOX */
-.total-box{background:linear-gradient(135deg,#1e3a5f,#2563eb);border-radius:18px;padding:26px;text-align:center;color:#fff;margin-bottom:20px}
-.total-box .tl{font-size:11px;letter-spacing:1px;font-weight:700;color:#93c5fd;margin-bottom:6px}
-.total-box .tv{font-size:36px;font-weight:900;letter-spacing:-1px}
-.total-box .ts{font-size:12px;color:#93c5fd;margin-top:6px}
-
-/* HERO */
 .hero{text-align:center;margin-bottom:32px}
 .hero-tag{display:inline-flex;align-items:center;gap:6px;background:#eff6ff;color:#1e3a5f;font-size:12px;font-weight:700;padding:5px 14px;border-radius:20px;border:1px solid #bfdbfe;margin-bottom:14px}
 .hero h1{font-size:28px;font-weight:900;color:#0f172a;line-height:1.2;margin-bottom:10px;letter-spacing:-.5px}
 .hero h1 span{color:#1e3a5f}
-.hero p{color:#64748b;font-size:14px;max-width:460px;margin:0 auto;line-height:1.6}
-
-/* PROCESS */
+.hero p{color:#64748b;font-size:14px;max-width:480px;margin:0 auto;line-height:1.6}
 .pg{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:26px}
 .pc{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:14px 10px;text-align:center}
 .pc-icon{font-size:22px;margin-bottom:5px}
 .pc-num{font-size:10px;color:#93c5fd;font-weight:800}
 .pc-title{font-size:13px;font-weight:700;color:#1e293b;margin:2px 0}
 .pc-desc{font-size:11px;color:#94a3b8;line-height:1.4}
-
-/* UPLOAD */
 .uz{border:2px dashed #cbd5e1;border-radius:14px;padding:44px 24px;text-align:center;cursor:pointer;transition:all .2s}
 .uz:hover,.uz.dragover{border-color:#1e3a5f;background:#eff6ff}
 .uz.has-file{border-color:#86efac;background:#f0fdf4;cursor:default}
@@ -129,68 +87,77 @@ textarea{resize:vertical}
 .u-sub{font-size:13px;color:#94a3b8}
 .dots{display:flex;justify-content:center;gap:6px;margin-top:12px}
 .dot{width:8px;height:8px;background:#2563eb;border-radius:50%;animation:bonce .8s infinite alternate}
-.dot:nth-child(2){animation-delay:.2s}
-.dot:nth-child(3){animation-delay:.4s}
+.dot:nth-child(2){animation-delay:.2s}.dot:nth-child(3){animation-delay:.4s}
 @keyframes bonce{from{transform:translateY(0);opacity:.4}to{transform:translateY(-8px);opacity:1}}
 .rm-btn{background:none;border:none;color:#94a3b8;font-size:13px;cursor:pointer;margin-top:10px;padding:4px 8px;border-radius:6px}
 .rm-btn:hover{color:#ef4444;background:#fef2f2}
-
-/* PREVIEW */
-.prev-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px;font-size:12px;color:#475569;font-family:'Courier New',monospace;white-space:pre-wrap;max-height:120px;overflow-y:auto;line-height:1.5}
+.prev-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px;font-size:12px;color:#475569;font-family:'Courier New',monospace;white-space:pre-wrap;max-height:100px;overflow-y:auto;line-height:1.5}
 .tags-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .sec-title{font-size:13px;font-weight:700;color:#374151;margin-bottom:12px;display:flex;align-items:center;gap:7px}
-.formula-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px 14px;font-family:'Courier New',monospace;font-size:12px;color:#475569;line-height:1.8}
-.formula-total{border-top:1px solid #e2e8f0;margin-top:8px;padding-top:8px;font-weight:700;color:#1e293b}
-
-/* TABLES */
-table{width:100%;border-collapse:collapse}
-th,td{text-align:left;padding:8px 6px;font-size:12px}
-th{color:#64748b;font-weight:600;border-bottom:1.5px solid #e2e8f0}
-td{color:#374151;border-bottom:1px solid #f1f5f9}
-tr:last-child td{border-bottom:none}
-tr:hover td{background:#f8fafc}
-.tdr{text-align:right;font-family:'Courier New',monospace}
-.td-g{color:#16a34a}.td-b{color:#1d4ed8}.td-a{color:#b45309}.td-bold{font-weight:700}
-.scroll-t{overflow-x:auto;max-height:260px;overflow-y:auto}
-.scroll-t thead th{position:sticky;top:0;background:#fff;z-index:1}
-.row-hi td{background:#eff6ff;font-weight:700}
-.row-tot td{background:#f0fdf4;font-weight:800;font-size:13px}
-
-/* REPORT HEADER */
-.rh{border-bottom:1px solid #e2e8f0;padding-bottom:18px;margin-bottom:22px;display:flex;align-items:flex-start;justify-content:space-between}
-.rh h2{font-size:19px;font-weight:800;color:#0f172a}
-
-/* MODAL */
-.mo{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:100;display:flex;align-items:center;justify-content:center}
-.mo-box{background:#fff;border-radius:16px;padding:28px;max-width:440px;width:90%}
-.mo-box h3{font-size:17px;font-weight:800;margin-bottom:8px}
-.mo-box p{font-size:13px;color:#64748b;margin-bottom:14px;line-height:1.5}
-
-/* INDICE CARD */
-.indice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
-.ic{border:2px solid #e2e8f0;border-radius:10px;padding:10px 8px;cursor:pointer;text-align:center;transition:all .15s;background:#fff}
+.indice-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-bottom:14px}
+.ic{border:2px solid #e2e8f0;border-radius:10px;padding:8px 4px;cursor:pointer;text-align:center;transition:all .15s;background:#fff}
 .ic:hover{border-color:#93c5fd;background:#eff6ff}
 .ic.sel{border-color:#1e3a5f;background:#eff6ff}
-.ic-nome{font-size:13px;font-weight:800;color:#1e3a5f}
+.ic-nome{font-size:12px;font-weight:800;color:#1e3a5f}
 .ic-taxa{font-size:11px;color:#16a34a;font-weight:700;margin-top:2px}
-.ic-taxa.loading{color:#94a3b8}
-.ic-taxa.erro{color:#ef4444}
+.ic-taxa.loading{color:#94a3b8}.ic-taxa.erro{color:#ef4444}
 .ic-desc{font-size:10px;color:#94a3b8;margin-top:1px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px 6px;font-size:12px}
+th{color:#64748b;font-weight:600;border-bottom:1.5px solid #e2e8f0;background:#f8fafc}
+td{color:#374151;border-bottom:1px solid #f1f5f9}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#fafafa}
+.tdr{text-align:right;font-family:'Courier New',monospace}
+.tdc{text-align:center}
+.td-g{color:#16a34a}.td-b{color:#1d4ed8}.td-a{color:#b45309}.td-bold{font-weight:700}
+.scroll-t{overflow-x:auto;max-height:320px;overflow-y:auto;border-radius:10px;border:1px solid #e2e8f0}
+.scroll-t table{border-radius:10px;overflow:hidden}
+.scroll-t thead th{position:sticky;top:0;z-index:1}
 
-.hidden{display:none!important}
+/* PARCELAS EDITOR */
+.parcela-row{display:grid;grid-template-columns:2fr 1.2fr 1.2fr 1.2fr auto;gap:8px;align-items:end;padding:10px;border:1px solid #e2e8f0;border-radius:10px;background:#fff;margin-bottom:8px}
+.parcela-row:nth-child(even){background:#fafafa}
+.parcela-num{font-size:11px;font-weight:700;color:#94a3b8;margin-bottom:4px}
+
+/* TOTAL BOX */
+.total-box{background:linear-gradient(135deg,#1e3a5f,#2563eb);border-radius:18px;padding:26px;text-align:center;color:#fff;margin-bottom:20px}
+.total-box .tl{font-size:11px;letter-spacing:1px;font-weight:700;color:#93c5fd;margin-bottom:6px}
+.total-box .tv{font-size:36px;font-weight:900;letter-spacing:-1px}
+.total-box .ts{font-size:12px;color:#93c5fd;margin-top:6px}
+
+/* METRICS */
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+.mc{border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;background:#fff}
+.mc.blue{background:#eff6ff;border-color:#bfdbfe}
+.mc.amber{background:#fffbeb;border-color:#fde68a}
+.mc.green{background:#f0fdf4;border-color:#bbf7d0}
+.mc-label{font-size:10px;color:#64748b;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px}
+.mc-val{font-size:16px;font-weight:800;color:#1e293b}
+.mc.blue .mc-val{color:#1d4ed8}.mc.amber .mc-val{color:#b45309}.mc.green .mc-val{color:#15803d}
+.mc-sub{font-size:10px;color:#94a3b8;margin-top:2px}
+
+.formula-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px 14px;font-family:'Courier New',monospace;font-size:12px;color:#475569;line-height:1.8}
+.formula-total{border-top:1px solid #e2e8f0;margin-top:8px;padding-top:8px;font-weight:700;color:#1e293b}
+.rh{border-bottom:1px solid #e2e8f0;padding-bottom:18px;margin-bottom:22px;display:flex;align-items:flex-start;justify-content:space-between}
+.rh h2{font-size:19px;font-weight:800;color:#0f172a}
 .footer{margin-top:28px;padding-top:14px;border-top:1px solid #f1f5f9;text-align:center;font-size:11px;color:#cbd5e1}
-
-/* Spinner inline */
+.hidden{display:none!important}
 .spin{display:inline-block;animation:spin .7s linear infinite}
 @keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.progress-bar{height:4px;background:#e2e8f0;border-radius:4px;overflow:hidden;margin-top:8px}
+.progress-fill{height:100%;background:linear-gradient(90deg,#1e3a5f,#3b82f6);border-radius:4px;transition:width .3s}
+.modo-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:20px;font-size:12px;font-weight:700;margin-bottom:12px}
+.modo-multi{background:#fffbeb;color:#b45309;border:1px solid #fde68a}
+.modo-single{background:#eff6ff;color:#1e3a5f;border:1px solid #bfdbfe}
+.row-tot td{background:#f0fdf4;font-weight:800}
+.row-honor td{background:#fffbeb;font-weight:700}
 </style>
 </head>
 <body>
-
-<!-- NAV -->
 <nav>
   <div class="nav-brand">
-    <span style="font-size:20px;">⚖️</span>
+    <span style="font-size:20px">⚖️</span>
     <span class="nav-name">CorrigeMais</span>
     <span class="nav-badge">Beta</span>
   </div>
@@ -201,59 +168,36 @@ tr:hover td{background:#f8fafc}
   </div>
 </nav>
 
-<!-- TAXA BANNER -->
 <div class="taxa-banner" id="taxaBanner">
-  <span class="taxa-loading"><span class="spin">⏳</span> Buscando taxas atualizadas no Banco Central...</span>
-</div>
-
-<!-- MODAL API KEY -->
-<div class="mo hidden" id="apiModal">
-  <div class="mo-box">
-    <h3>🔑 Chave da API Anthropic</h3>
-    <p>Para extrair dados automaticamente dos documentos com IA, informe sua chave. Fica salva apenas nesta sessão.</p>
-    <label class="fl">API Key (sk-ant-...)</label>
-    <input type="password" id="apiKeyInput" placeholder="sk-ant-api03-..." style="margin-bottom:10px">
-    <div style="font-size:11px;color:#94a3b8;margin-bottom:14px">
-      Obtenha em <a href="https://console.anthropic.com" target="_blank" style="color:#1e3a5f">console.anthropic.com</a> · Sem chave, dados de exemplo são usados.
-    </div>
-    <div class="btn-row">
-      <button class="btn btn-secondary" onclick="closeModal(false)">Usar sem chave</button>
-      <button class="btn btn-primary" onclick="closeModal(true)">Salvar e continuar</button>
-    </div>
-  </div>
+  <span style="color:#94a3b8;font-style:italic"><span class="spin">⏳</span> Buscando taxas no Banco Central...</span>
 </div>
 
 <main>
   <div class="steps" id="stepIndicator"></div>
 
-  <!-- ═══════════════ STEP 0: UPLOAD ═══════════════ -->
+  <!-- ══ STEP 0: UPLOAD ══ -->
   <div id="step0">
     <div class="hero">
-      <div class="hero-tag">⚡ Taxas ao vivo do Banco Central</div>
+      <div class="hero-tag">⚡ Múltiplas parcelas · Taxas reais BCB</div>
       <h1>Atualização monetária automática<br><span>por documento</span></h1>
-      <p>Envie seu arquivo, confira os dados extraídos e gere o cálculo com taxas reais atualizadas.</p>
+      <p>Envie o PDF com os débitos. A IA lê todas as parcelas, busca os fatores reais do Banco Central e calcula tudo automaticamente.</p>
     </div>
-
     <div class="pg">
       <div class="pc"><div class="pc-icon">📤</div><div class="pc-num">01</div><div class="pc-title">Enviar</div><div class="pc-desc">PDF, imagem, DOCX, XLSX ou CSV</div></div>
-      <div class="pc"><div class="pc-icon">🔍</div><div class="pc-num">02</div><div class="pc-title">Extrair</div><div class="pc-desc">IA identifica valores e datas</div></div>
-      <div class="pc"><div class="pc-icon">📊</div><div class="pc-num">03</div><div class="pc-title">Calcular</div><div class="pc-desc">Taxas reais do Banco Central</div></div>
-      <div class="pc"><div class="pc-icon">📋</div><div class="pc-num">04</div><div class="pc-title">Relatório</div><div class="pc-desc">PDF com memória de cálculo</div></div>
+      <div class="pc"><div class="pc-icon">🤖</div><div class="pc-num">02</div><div class="pc-title">IA Extrai</div><div class="pc-desc">Todas as parcelas e datas</div></div>
+      <div class="pc"><div class="pc-icon">📊</div><div class="pc-num">03</div><div class="pc-title">BCB Calcula</div><div class="pc-desc">Fatores reais mês a mês</div></div>
+      <div class="pc"><div class="pc-icon">📋</div><div class="pc-num">04</div><div class="pc-title">Relatório</div><div class="pc-desc">PDF completo com memória</div></div>
     </div>
-
     <div class="card" style="margin-bottom:14px">
       <div class="card-body">
         <div class="uz" id="uploadZone" onclick="triggerUpload()" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event)">
-          <div id="uIdle">
-            <div class="u-icon">☁️</div>
-            <div class="u-title">Arraste o arquivo ou clique para selecionar</div>
-            <div class="u-sub">PDF · Imagem · DOCX · XLSX · CSV — até 20MB</div>
-          </div>
+          <div id="uIdle"><div class="u-icon">☁️</div><div class="u-title">Arraste o arquivo ou clique para selecionar</div><div class="u-sub">PDF · Imagem · DOCX · XLSX · CSV — até 20MB</div></div>
           <div id="uLoad" class="hidden">
-            <div class="u-icon" style="animation:bonce 1s infinite alternate">🔍</div>
-            <div class="u-title" style="color:#1d4ed8">Processando documento com IA...</div>
-            <div class="u-sub" style="color:#93c5fd">Extraindo valores, datas e informações financeiras</div>
+            <div class="u-icon">🤖</div>
+            <div class="u-title" style="color:#1d4ed8" id="uLoadMsg">IA lendo documento...</div>
+            <div class="u-sub" style="color:#93c5fd" id="uLoadSub">Identificando parcelas, valores e datas</div>
             <div class="dots"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+            <div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
           </div>
           <div id="uDone" class="hidden">
             <div class="u-icon" id="fileIcon">📄</div>
@@ -267,131 +211,118 @@ tr:hover td{background:#f8fafc}
         <div style="text-align:center"><button class="rm-btn hidden" id="removeBtn" onclick="removeFile()">🗑 Remover arquivo</button></div>
       </div>
     </div>
-
     <div class="card hidden" id="previewCard" style="margin-bottom:14px">
       <div class="card-body">
         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px">
-          <div class="sec-title" style="margin:0">📄 Prévia do conteúdo extraído</div>
-          <span class="badge" id="confBadge"></span>
+          <div class="sec-title" style="margin:0">📄 Dados extraídos pela IA</div>
+          <div style="display:flex;gap:6px;align-items:center">
+            <span class="badge" id="modoBadge"></span>
+            <span class="badge" id="confBadge"></span>
+          </div>
         </div>
         <div class="prev-box" id="prevText"></div>
         <div class="tags-row" id="tagsRow"></div>
       </div>
     </div>
-
     <button class="btn btn-primary hidden" id="btn0Next" onclick="goToStep1()">Conferir dados extraídos →</button>
   </div>
 
-  <!-- ═══════════════ STEP 1: CONFERIR ═══════════════ -->
+  <!-- ══ STEP 1: CONFERIR ══ -->
   <div id="step1" class="hidden">
     <div style="margin-bottom:20px">
       <h2 style="font-size:20px;font-weight:800;color:#0f172a;margin-bottom:5px">Conferir e completar dados</h2>
-      <p style="font-size:13px;color:#64748b">A IA identificou os dados abaixo. Corrija ou preencha antes de calcular.</p>
+      <p style="font-size:13px;color:#64748b">Revise o que a IA extraiu. Corrija valores ou datas se necessário.</p>
     </div>
-
     <div class="alert al-amber hidden" id="missingAlert"></div>
 
-    <div class="card" style="margin-bottom:16px">
+    <!-- CONFIG GLOBAL -->
+    <div class="card" style="margin-bottom:14px">
       <div class="card-body">
-        <div class="grid2">
+        <div class="sec-title">⚙️ Configuração geral</div>
+        <div class="grid2" style="margin-bottom:12px">
           <div>
-            <label class="fl">Valor original (R$) <span class="req">*</span></label>
-            <input type="number" id="f_valor" step="0.01" min="0" placeholder="Ex: 15000.00" oninput="validateStep1()">
-          </div>
-          <div>
-            <label class="fl">Data inicial <span class="req">*</span></label>
-            <input type="date" id="f_dataInicial" oninput="validateStep1()">
-          </div>
-          <div>
-            <label class="fl">Data final <span class="req">*</span></label>
+            <label class="fl">Data final de correção <span class="req">*</span></label>
             <input type="date" id="f_dataFinal" oninput="validateStep1()">
+            <div class="fhint">Data de referência para todos os cálculos</div>
           </div>
+          <div>
+            <label class="fl">Índice de correção <span class="req">*</span></label>
+            <div class="indice-grid" id="indiceGrid" style="margin-bottom:0"></div>
+          </div>
+        </div>
+        <div class="grid4">
           <div>
             <label class="fl">Tipo de juros</label>
             <select id="f_tipoJuros">
-              <option value="simples">Juros simples</option>
-              <option value="compostos">Juros compostos</option>
+              <option value="simples">Simples</option>
+              <option value="compostos">Compostos</option>
             </select>
           </div>
           <div>
             <label class="fl">Juros ao mês (%)</label>
-            <input type="number" id="f_taxaJuros" step="0.01" min="0" placeholder="Ex: 1.00" value="1">
+            <input type="number" id="f_taxaJuros" step="0.01" min="0" value="1" placeholder="1.00">
           </div>
           <div>
             <label class="fl">Multa (%)</label>
-            <input type="number" id="f_multa" step="0.01" min="0" placeholder="Ex: 2.00" value="0">
+            <input type="number" id="f_multa" step="0.01" min="0" value="0" placeholder="0">
           </div>
-          <div class="s2">
-            <label class="fl">Observações do documento</label>
-            <textarea id="f_obs" rows="2" placeholder="Notas extraídas ou informações adicionais..."></textarea>
+          <div>
+            <label class="fl">Honorários (%)</label>
+            <input type="number" id="f_honorarios" step="0.01" min="0" value="0" placeholder="Ex: 10">
+            <div class="fhint">Sobre o total</div>
           </div>
         </div>
-      </div>
-    </div>
-
-    <!-- Seleção de índice com taxas ao vivo -->
-    <div class="card" style="margin-bottom:16px">
-      <div class="card-body">
-        <div class="sec-title">📊 Índice de correção monetária <span class="badge bd-green" style="margin-left:6px">Taxas ao vivo — BCB</span></div>
-        <div class="indice-grid" id="indiceGrid"></div>
-        <div id="indiceCustomField" class="hidden">
+        <div id="indiceCustomField" class="hidden" style="margin-top:10px">
           <label class="fl">Taxa anual personalizada (%)</label>
           <input type="number" id="f_taxaCustom" step="0.01" min="0" placeholder="Ex: 12.00">
         </div>
-        <div id="indiceInfo" style="font-size:11px;color:#64748b;margin-top:6px"></div>
+        <div id="indiceInfo" style="font-size:11px;color:#64748b;margin-top:8px"></div>
       </div>
     </div>
 
-    <div class="alert al-amber">
-      ⚖️ <strong>Aviso legal:</strong> Os cálculos são estimativas. Consulte profissional responsável antes de uso jurídico, contábil ou financeiro.
+    <!-- PARCELAS -->
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-body">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
+          <div class="sec-title" style="margin:0" id="parcelasTitle">📋 Parcelas identificadas</div>
+          <button class="btn btn-secondary btn-sm" onclick="adicionarParcela()">+ Adicionar linha</button>
+        </div>
+        <div id="parcelasContainer"></div>
+      </div>
     </div>
 
+    <!-- GUIA JURÍDICO -->
+    <div style="margin-bottom:14px;padding:10px 12px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:9px;font-size:11px;color:#64748b;line-height:1.9">
+      <strong style="color:#374151;display:block;margin-bottom:3px">📌 Guia rápido — qual índice usar:</strong>
+      <span style="display:inline-block;min-width:68px;font-weight:700;color:#dc2626">IPCA-E</span> Precatórios federais (EC 113/2021) · Ações cíveis em geral<br>
+      <span style="display:inline-block;min-width:68px;font-weight:700;color:#0369a1">TR</span> Trabalhista (até mar/2021) · FGTS · Contratos bancários<br>
+      <span style="display:inline-block;min-width:68px;font-weight:700;color:#16a34a">IPCA</span> Ações cíveis · Contratos em geral · Pós mar/2021 (trabalhista)<br>
+      <span style="display:inline-block;min-width:68px;font-weight:700;color:#1e3a5f">Selic</span> Débitos tributários federais · Juros sobre restituições<br>
+      <span style="display:inline-block;min-width:68px;font-weight:700;color:#047857">IGP-M</span> Contratos de aluguel<br>
+      <span style="display:inline-block;min-width:68px;font-weight:700;color:#7c3aed">TJLP</span> Financiamentos BNDES
+    </div>
+
+    <div class="alert al-amber">⚖️ <strong>Aviso legal:</strong> Estimativas automatizadas. Consulte profissional responsável antes de uso jurídico ou financeiro.</div>
     <div class="btn-row">
       <button class="btn btn-secondary" onclick="goToStep(0)">← Voltar</button>
-      <button class="btn btn-primary" id="btn1Next" onclick="goToStep2()" disabled>Calcular atualização →</button>
+      <button class="btn btn-primary" id="btn1Next" onclick="executarCalculo()" disabled>Calcular com fatores reais BCB →</button>
     </div>
   </div>
 
-  <!-- ═══════════════ STEP 2: RESULTADO ═══════════════ -->
+  <!-- ══ STEP 2: CALCULANDO ══ -->
   <div id="step2" class="hidden">
-    <div style="margin-bottom:20px">
-      <h2 style="font-size:20px;font-weight:800;color:#0f172a;margin-bottom:5px">Resultado do cálculo</h2>
-      <p style="font-size:13px;color:#64748b" id="step2Sub"></p>
-    </div>
-
-    <div class="alert al-blue hidden" id="taxaFontInfo"></div>
-
-    <div class="metrics-grid">
-      <div class="mc"><div class="mc-label">Valor original</div><div class="mc-val" id="m_orig"></div></div>
-      <div class="mc blue"><div class="mc-label">Valor corrigido</div><div class="mc-val" id="m_corr"></div><div class="mc-sub" id="m_corrSub"></div></div>
-      <div class="mc amber"><div class="mc-label">Juros</div><div class="mc-val" id="m_juros"></div><div class="mc-sub" id="m_jurosSub"></div></div>
-      <div class="mc"><div class="mc-label">Multa</div><div class="mc-val" id="m_multa"></div><div class="mc-sub" id="m_multaSub"></div></div>
-    </div>
-
-    <div class="total-box">
-      <div class="tl">TOTAL ATUALIZADO</div>
-      <div class="tv" id="m_total"></div>
-      <div class="ts" id="m_totalSub"></div>
-    </div>
-
-    <div class="card" style="margin-bottom:18px">
-      <div class="card-body">
-        <div class="sec-title">📊 Memória de cálculo (prévia)</div>
-        <div class="scroll-t" style="max-height:200px">
-          <table><thead><tr><th>Período</th><th>Fator</th><th class="tdr">Correção</th><th class="tdr">Saldo</th></tr></thead>
-          <tbody id="memoriaPreview"></tbody></table>
-        </div>
-        <div id="memoriaMore" class="hidden" style="text-align:center;font-size:11px;color:#94a3b8;padding:8px 0"></div>
+    <div style="text-align:center;padding:60px 20px">
+      <div style="font-size:48px;margin-bottom:16px">📊</div>
+      <h2 style="font-size:20px;font-weight:800;margin-bottom:8px">Calculando com fatores reais do BCB</h2>
+      <p style="color:#64748b;font-size:14px;margin-bottom:20px" id="calcStatus">Buscando fatores mensais...</p>
+      <div class="progress-bar" style="max-width:400px;margin:0 auto;height:8px">
+        <div class="progress-fill" id="calcProgress" style="width:5%"></div>
       </div>
-    </div>
-
-    <div class="btn-row">
-      <button class="btn btn-secondary" onclick="goToStep(1)">← Editar dados</button>
-      <button class="btn btn-primary" onclick="goToStep3()">Gerar relatório completo →</button>
+      <p style="font-size:12px;color:#94a3b8;margin-top:10px" id="calcDetalhe"></p>
     </div>
   </div>
 
-  <!-- ═══════════════ STEP 3: RELATÓRIO ═══════════════ -->
+  <!-- ══ STEP 3: RELATÓRIO ══ -->
   <div id="step3" class="hidden">
     <div class="rh">
       <div>
@@ -404,13 +335,43 @@ tr:hover td{background:#f8fafc}
       <span class="badge bd-green">✓ Calculado</span>
     </div>
 
-    <div class="card hidden" id="obsCard" style="margin-bottom:16px">
+    <!-- Resumo executivo -->
+    <div class="metrics-grid" id="metricsGrid"></div>
+    <div class="total-box">
+      <div class="tl">TOTAL ATUALIZADO</div>
+      <div class="tv" id="r_total"></div>
+      <div class="ts" id="r_totalSub"></div>
+    </div>
+
+    <!-- Info da fonte -->
+    <div class="alert al-blue hidden" id="fonteInfo"></div>
+
+    <!-- Tabela de parcelas -->
+    <div class="card" style="margin-bottom:16px">
       <div class="card-body">
-        <div class="sec-title">📄 Dados extraídos do documento</div>
-        <div class="prev-box" id="reportObs"></div>
+        <div class="sec-title" id="tabelaParcelasTitle">📋 Cálculo por parcela</div>
+        <div class="scroll-t">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Descrição</th>
+                <th>Data inicial</th>
+                <th class="tdr">Valor original</th>
+                <th class="tdr">Fator</th>
+                <th class="tdr">Valor corrigido</th>
+                <th class="tdr">Juros</th>
+                <th class="tdr">Multa</th>
+                <th class="tdr">Total parcela</th>
+              </tr>
+            </thead>
+            <tbody id="tabelaParcelas"></tbody>
+          </table>
+        </div>
       </div>
     </div>
 
+    <!-- Parâmetros -->
     <div class="card" style="margin-bottom:16px">
       <div class="card-body">
         <div class="sec-title">Parâmetros utilizados</div>
@@ -418,13 +379,7 @@ tr:hover td{background:#f8fafc}
       </div>
     </div>
 
-    <div class="card" style="margin-bottom:16px">
-      <div class="card-body">
-        <div class="sec-title">Composição do valor atualizado</div>
-        <table id="reportCalc"><tbody></tbody></table>
-      </div>
-    </div>
-
+    <!-- Fórmula -->
     <div class="card" style="margin-bottom:16px">
       <div class="card-body">
         <div class="sec-title">Fórmula aplicada</div>
@@ -432,689 +387,739 @@ tr:hover td{background:#f8fafc}
       </div>
     </div>
 
-    <div class="card" style="margin-bottom:16px">
-      <div class="card-body">
-        <div class="sec-title" id="memoriaTitle">Memória de cálculo</div>
-        <div class="scroll-t">
-          <table><thead><tr><th>#</th><th>Período</th><th>Fator mensal</th><th class="tdr">Correção</th><th class="tdr">Saldo acumulado</th></tr></thead>
-          <tbody id="memoriaFull"></tbody></table>
-        </div>
-      </div>
-    </div>
-
-    <div class="alert al-amber">
-      ⚖️ <strong>Aviso legal:</strong> Cálculos gerados automaticamente. Devem ser conferidos por advogado, contador ou perito antes de uso jurídico ou financeiro. Taxas obtidas via API do Banco Central do Brasil.
-    </div>
+    <div class="alert al-amber">⚖️ <strong>Aviso legal:</strong> Cálculos gerados automaticamente. Devem ser conferidos por advogado, contador ou perito antes de uso jurídico ou financeiro. Fatores obtidos via API oficial do Banco Central do Brasil.</div>
 
     <div class="btn-row">
       <button class="btn btn-secondary" onclick="restart()">+ Novo cálculo</button>
       <button class="btn btn-primary" id="btnPDF" onclick="exportPDF()">📥 Exportar relatório em PDF</button>
     </div>
-
-    <div class="footer">CorrigeMais · Plataforma de Atualização Monetária · v1.1 · Taxas via API BCB/SGS</div>
+    <div class="footer">CorrigeMais · Plataforma de Atualização Monetária · v2.0 · Fatores reais via API BCB/SGS</div>
   </div>
 </main>
 
 <script>
-// ══════════════════════════════════════════════
-// ESTADO GLOBAL
-// ══════════════════════════════════════════════
+// ══ ESTADO ══
 const S = {
-  step: 0, apiKey: '',
-  file: null, dadosDoc: null, form: null, resultado: null,
-  taxas: {}, taxasLoaded: false, taxasErro: false,
-  indice: 'IPCA'
+  step:0,
+  apiKey:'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',
+  file:null, dadosDoc:null, parcelas:[], form:null, resultado:null,
+  taxas:{}, taxasLoaded:false, indice:'IPCA'
 };
 
-// ══════════════════════════════════════════════
-// CONFIGURAÇÃO DOS ÍNDICES
-// Código SGS do Banco Central para buscar fatores mensais reais
-// ══════════════════════════════════════════════
+// ══ ÍNDICES ══
 const INDICES_CFG = {
-  IPCA:        { nome:'IPCA',     desc:'Preços ao Consumidor Amplo',   sgs:433,   cor:'#16a34a' },
-  INPC:        { nome:'INPC',     desc:'Preços ao Consumidor',         sgs:188,   cor:'#0891b2' },
-  IGPM:        { nome:'IGP-M',    desc:'Índice Geral de Preços Mercado',sgs:189,  cor:'#7c3aed' },
-  SELIC:       { nome:'Selic',    desc:'Taxa Selic mensal acumulada',  sgs:4390,  cor:'#1e3a5f' },
-  CDI:         { nome:'CDI',      desc:'Cert. Depósito Interbancário', sgs:12,    cor:'#b45309' },
-  POUPANCA:    { nome:'Poupança', desc:'Rendimento da poupança',       sgs:195,   cor:'#15803d' },
-  PERSONALIZADO:{ nome:'Custom',  desc:'Taxa informada manualmente',   sgs:null,  cor:'#94a3b8' },
+  IPCA:    {nome:'IPCA',   desc:'Preços ao Consumidor Amplo',   sgs:433,   fallback:0.44},
+  INPC:    {nome:'INPC',   desc:'Preços ao Consumidor',         sgs:188,   fallback:0.43},
+  IGPM:    {nome:'IGP-M',  desc:'Índice Geral de Preços',       sgs:189,   fallback:0.14},
+  SELIC:   {nome:'Selic',  desc:'Taxa Selic mensal',            sgs:4390,  fallback:0.82},
+  CDI:     {nome:'CDI',    desc:'Dep. Interbancário',           sgs:12,    fallback:0.81},
+  POUPANCA:{nome:'Poupança',desc:'Rendimento poupança',         sgs:195,   fallback:0.51},
+  IPCAE:   {nome:'IPCA-E', desc:'Precatórios · ações cíveis',  sgs:10764, fallback:0.44},
+  TR:      {nome:'TR',     desc:'FGTS · trabalhista · bancário',sgs:226,   fallback:0.07},
+  TJLP:    {nome:'TJLP',   desc:'Financiamentos BNDES',        sgs:256,   fallback:0.54},
+  PERSONALIZADO:{nome:'Custom',desc:'Taxa manual',             sgs:null,  fallback:0},
 };
 
-// ══════════════════════════════════════════════
-// BUSCA DE TAXAS NO BCB — via proxy CORS + timeout
-// O BCB bloqueia fetch direto do browser (CORS).
-// Usamos allorigins.win como proxy transparente.
-// Timeout de 8s para nunca ficar preso infinitamente.
-// ══════════════════════════════════════════════
+const STEP_NAMES = ['Upload','Conferir','Calculando','Relatório'];
 
-// Fetch com timeout
-async function fetchComTimeout(url, ms = 8000) {
-  const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), ms);
-  try {
-    const resp = await fetch(url, { signal: ctrl.signal });
-    clearTimeout(timer);
-    return resp;
-  } catch(e) {
-    clearTimeout(timer);
-    throw e;
+// ══ UTILITÁRIOS ══
+function fmtBRL(v){return new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(v||0)}
+function fmtDate(d){if(!d)return'–';const[y,m,dia]=d.split('-');return`${dia}/${m}/${y}`}
+function parseDate(s){if(!s)return null;if(s.includes('/'))return s.split('/').reverse().join('-');return s}
+function monthsDiff(d1,d2){const a=new Date(d1),b=new Date(d2);return(b.getFullYear()-a.getFullYear())*12+(b.getMonth()-a.getMonth())}
+
+// ══ BCB API ══
+async function fetchComTimeout(url,ms=8000){
+  const ctrl=new AbortController();
+  const t=setTimeout(()=>ctrl.abort(),ms);
+  try{const r=await fetch(url,{signal:ctrl.signal});clearTimeout(t);return r}catch(e){clearTimeout(t);throw e}
+}
+function proxyUrl(u){return`https://api.allorigins.win/raw?url=${encodeURIComponent(u)}`}
+
+async function fetchTaxaBCB(sgs,n=2){
+  const url=`https://api.bcb.gov.br/dados/serie/bcdata.sgs.${sgs}/dados/ultimos/${n}?formato=json`;
+  for(const u of[url,proxyUrl(url)]){
+    try{
+      const r=await fetchComTimeout(u,7000);
+      if(!r.ok)continue;
+      const d=JSON.parse(await r.text());
+      if(d&&d.length>0)return d[d.length-1];
+    }catch(e){continue}
   }
+  throw new Error('sem dados');
 }
 
-// Monta URL via proxy allorigins (resolve CORS em qualquer host)
-function proxyUrl(urlOriginal) {
-  return `https://api.allorigins.win/raw?url=${encodeURIComponent(urlOriginal)}`;
-}
-
-async function fetchTaxaBCB(codigoSGS, meses = 3) {
-  const urlBCB = `https://api.bcb.gov.br/dados/serie/bcdata.sgs.${codigoSGS}/dados/ultimos/${meses}?formato=json`;
-  // Tenta direto primeiro (funciona em alguns ambientes), depois via proxy
-  let data = null;
-  for (const url of [urlBCB, proxyUrl(urlBCB)]) {
-    try {
-      const resp = await fetchComTimeout(url, 7000);
-      if (!resp.ok) continue;
-      const text = await resp.text();
-      data = JSON.parse(text);
-      if (data && data.length > 0) break;
-    } catch(e) { continue; }
+async function fetchFatoresPeriodo(sgs,di,df){
+  const fmt=d=>{const[y,m,dia]=d.split('-');return`${dia}/${m}/${y}`};
+  const url=`https://api.bcb.gov.br/dados/serie/bcdata.sgs.${sgs}/dados?formato=json&dataInicial=${fmt(di)}&dataFinal=${fmt(df)}`;
+  for(const u of[url,proxyUrl(url)]){
+    try{
+      const r=await fetchComTimeout(u,12000);
+      if(!r.ok)continue;
+      const d=JSON.parse(await r.text());
+      if(d&&d.length>0)return d;
+    }catch(e){continue}
   }
-  if (!data || data.length === 0) throw new Error('Sem dados');
-  return data[data.length - 1];
+  return[];
 }
 
-// Busca fatores mensais de um período completo (para memória de cálculo real)
-async function fetchFatoresPeriodo(codigoSGS, dataInicio, dataFim) {
-  const fmt = d => { const [y,m,dia] = d.split('-'); return `${dia}/${m}/${y}`; };
-  const urlBCB = `https://api.bcb.gov.br/dados/serie/bcdata.sgs.${codigoSGS}/dados?formato=json&dataInicial=${fmt(dataInicio)}&dataFinal=${fmt(dataFim)}`;
-  let data = null;
-  for (const url of [urlBCB, proxyUrl(urlBCB)]) {
-    try {
-      const resp = await fetchComTimeout(url, 10000);
-      if (!resp.ok) continue;
-      const text = await resp.text();
-      data = JSON.parse(text);
-      if (data && data.length > 0) break;
-    } catch(e) { continue; }
-  }
-  return data || [];
-}
-
-// Inicializa: busca todas as taxas atuais
-async function initTaxas() {
-  const banner = document.getElementById('taxaBanner');
-  const promises = Object.entries(INDICES_CFG)
-    .filter(([k, v]) => v.sgs !== null)
-    .map(async ([key, cfg]) => {
-      try {
-        const d = await fetchTaxaBCB(cfg.sgs, 2);
-        S.taxas[key] = { valor: parseFloat(d.valor.replace(',','.')), data: d.data, fonte: 'BCB/SGS' };
-      } catch(e) {
-        // Fallback com taxa de referência se BCB não responder (CORS em arquivo local)
-        const fallbacks = { IPCA:0.44, INPC:0.43, IGPM:0.14, SELIC:0.82, CDI:0.81, POUPANCA:0.51 };
-        S.taxas[key] = { valor: fallbacks[key] || 0.5, data: 'estimado', fonte: 'referência', fallback: true };
-      }
-    });
+// ══ INIT TAXAS ══
+async function initTaxas(){
+  const banner=document.getElementById('taxaBanner');
+  const promises=Object.entries(INDICES_CFG).filter(([k,v])=>v.sgs).map(async([key,cfg])=>{
+    try{
+      const d=await fetchTaxaBCB(cfg.sgs);
+      S.taxas[key]={valor:parseFloat(d.valor.replace(',','.')),data:d.data,fonte:'BCB'};
+    }catch(e){
+      S.taxas[key]={valor:cfg.fallback,data:'ref',fonte:'referência',fallback:true};
+    }
+  });
   await Promise.all(promises);
-  S.taxasLoaded = true;
-
-  // Renderiza banner
-  const allFallback = Object.values(S.taxas).every(t => t.fallback);
-  let html = '';
-  if (allFallback) {
-    html = `<span class="taxa-erro">⚠️ Não foi possível conectar ao Banco Central (requer servidor web). Usando taxas de referência.</span>`;
-  } else {
-    html += `<span class="taxa-live"></span><strong style="font-size:12px;color:#1e3a5f;margin-right:4px">Taxas ao vivo BCB</strong>`;
-    Object.entries(S.taxas).forEach(([key, t]) => {
-      if (!INDICES_CFG[key] || !INDICES_CFG[key].sgs) return;
-      html += `<span class="taxa-item"><span style="font-weight:600;color:#475569">${INDICES_CFG[key].nome}:</span> <span class="taxa-val">${t.valor.toFixed(2).replace('.',',')}% a.m.</span></span>`;
+  S.taxasLoaded=true;
+  const allFallback=Object.values(S.taxas).every(t=>t.fallback);
+  let html='';
+  if(allFallback){
+    html=`<span style="color:#ef4444">⚠️ BCB offline — usando taxas de referência</span>`;
+  }else{
+    html+=`<span class="taxa-live"></span><strong style="font-size:12px;color:#1e3a5f;margin-right:4px">Taxas BCB ao vivo</strong>`;
+    Object.entries(S.taxas).forEach(([key,t])=>{
+      if(!INDICES_CFG[key]?.sgs)return;
+      html+=`<span class="taxa-item"><span style="font-weight:600">${INDICES_CFG[key].nome}:</span> <span class="taxa-val">${t.valor.toFixed(2).replace('.',',')}%</span></span>`;
     });
   }
-  html += `<span class="taxa-updated">Atualizado: ${new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}</span>`;
-  banner.innerHTML = html;
+  html+=`<span class="taxa-updated">Atualizado ${new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}</span>`;
+  banner.innerHTML=html;
   renderIndiceGrid();
 }
 
-// ══════════════════════════════════════════════
-// STEPS
-// ══════════════════════════════════════════════
-const STEP_NAMES = ['Upload','Conferir Dados','Calcular','Relatório'];
-
-function renderSteps(cur) {
-  const el = document.getElementById('stepIndicator');
-  el.innerHTML = '';
-  STEP_NAMES.forEach((s,i) => {
-    const item = document.createElement('div'); item.className = 'step-item';
-    const col = document.createElement('div'); col.className = 'step-col';
-    const circ = document.createElement('div');
-    circ.className = 'step-circle' + (i<cur?' done':i===cur?' active':'');
-    circ.textContent = i<cur?'✓':i+1;
-    const lbl = document.createElement('div');
-    lbl.className = 'step-label'+(i===cur?' active':'');
-    lbl.textContent = s;
-    col.appendChild(circ); col.appendChild(lbl); item.appendChild(col);
-    if (i<STEP_NAMES.length-1) {
-      const line = document.createElement('div');
-      line.className = 'step-line'+(i<cur?' done':'');
-      item.appendChild(line);
-    }
+// ══ STEPS ══
+function renderSteps(cur){
+  const el=document.getElementById('stepIndicator');el.innerHTML='';
+  STEP_NAMES.forEach((s,i)=>{
+    const item=document.createElement('div');item.className='step-item';
+    const col=document.createElement('div');col.className='step-col';
+    const circ=document.createElement('div');
+    circ.className='step-circle'+(i<cur?' done':i===cur?' active':'');
+    circ.textContent=i<cur?'✓':i+1;
+    const lbl=document.createElement('div');lbl.className='step-label'+(i===cur?' active':'');lbl.textContent=s;
+    col.appendChild(circ);col.appendChild(lbl);item.appendChild(col);
+    if(i<STEP_NAMES.length-1){const line=document.createElement('div');line.className='step-line'+(i<cur?' done':'');item.appendChild(line);}
     el.appendChild(item);
   });
 }
-
-function goToStep(n) {
-  ['step0','step1','step2','step3'].forEach((id,i) => document.getElementById(id).classList.toggle('hidden', i!==n));
-  S.step = n; renderSteps(n);
-  window.scrollTo({top:0,behavior:'smooth'});
+function goToStep(n){
+  ['step0','step1','step2','step3'].forEach((id,i)=>document.getElementById(id).classList.toggle('hidden',i!==n));
+  S.step=n;renderSteps(n);window.scrollTo({top:0,behavior:'smooth'});
 }
 
-// ══════════════════════════════════════════════
-// MODAL API KEY
-// ══════════════════════════════════════════════
-function showModal(cb) { S._cb = cb; document.getElementById('apiModal').classList.remove('hidden'); }
-function closeModal(save) {
-  if (save) S.apiKey = document.getElementById('apiKeyInput').value.trim();
-  document.getElementById('apiModal').classList.add('hidden');
-  if (S._cb) S._cb();
-}
-
-// ══════════════════════════════════════════════
-// GRID DE ÍNDICES
-// ══════════════════════════════════════════════
-function renderIndiceGrid(selected) {
-  selected = selected || S.indice;
-  const grid = document.getElementById('indiceGrid');
-  grid.innerHTML = '';
-  Object.entries(INDICES_CFG).forEach(([key, cfg]) => {
-    const card = document.createElement('div');
-    card.className = 'ic' + (key===selected?' sel':'');
-    card.onclick = () => selectIndice(key);
-    const t = S.taxas[key];
-    let taxaHtml = '';
-    if (key === 'PERSONALIZADO') {
-      taxaHtml = '<div class="ic-taxa" style="color:#94a3b8">taxa manual</div>';
-    } else if (!S.taxasLoaded) {
-      taxaHtml = '<div class="ic-taxa loading"><span class="spin">⏳</span></div>';
-    } else if (t) {
-      taxaHtml = `<div class="ic-taxa${t.fallback?' erro':''}">${t.valor.toFixed(2).replace('.',',')}% a.m.${t.fallback?' ⚠️':''}</div>`;
-    }
-    card.innerHTML = `<div class="ic-nome">${cfg.nome}</div>${taxaHtml}<div class="ic-desc">${cfg.desc.substring(0,22)}</div>`;
-    grid.appendChild(card);
+// ══ ÍNDICE GRID ══
+function renderIndiceGrid(sel){
+  sel=sel||S.indice;
+  const grid=document.getElementById('indiceGrid');
+  grid.innerHTML='';
+  Object.entries(INDICES_CFG).forEach(([key,cfg])=>{
+    const c=document.createElement('div');c.className='ic'+(key===sel?' sel':'');
+    c.onclick=()=>selectIndice(key);
+    const t=S.taxas[key];
+    let th='';
+    if(key==='PERSONALIZADO')th=`<div class="ic-taxa" style="color:#94a3b8">manual</div>`;
+    else if(!S.taxasLoaded)th=`<div class="ic-taxa loading">...</div>`;
+    else if(t)th=`<div class="ic-taxa${t.fallback?' erro':''}">${t.valor.toFixed(2).replace('.',',')}%${t.fallback?' ⚠':''}</div>`;
+    c.innerHTML=`<div class="ic-nome">${cfg.nome}</div>${th}<div class="ic-desc" style="font-size:9px">${cfg.desc.substring(0,18)}</div>`;
+    grid.appendChild(c);
   });
 }
-
-function selectIndice(key) {
-  S.indice = key;
-  renderIndiceGrid(key);
-  const customField = document.getElementById('indiceCustomField');
-  customField.classList.toggle('hidden', key !== 'PERSONALIZADO');
-  const info = document.getElementById('indiceInfo');
-  if (key !== 'PERSONALIZADO' && S.taxas[key]) {
-    const t = S.taxas[key];
-    info.innerHTML = t.fallback
-      ? `⚠️ Taxa de referência (BCB offline): ${t.valor.toFixed(4).replace('.',',')}% a.m.`
-      : `✅ Taxa ao vivo BCB/SGS série ${INDICES_CFG[key].sgs}: <strong>${t.valor.toFixed(4).replace('.',',')}% a.m.</strong> (ref. ${t.data})`;
-  } else {
-    info.textContent = '';
-  }
+function selectIndice(key){
+  S.indice=key;renderIndiceGrid(key);
+  document.getElementById('indiceCustomField').classList.toggle('hidden',key!=='PERSONALIZADO');
+  const info=document.getElementById('indiceInfo');
+  const t=S.taxas[key];
+  if(key!=='PERSONALIZADO'&&t){
+    info.innerHTML=t.fallback
+      ?`⚠️ Referência (BCB offline): ${t.valor.toFixed(4).replace('.',',')}% a.m.`
+      :`✅ Ao vivo BCB SGS ${INDICES_CFG[key].sgs}: <strong>${t.valor.toFixed(4).replace('.',',')}% a.m.</strong> (${t.data})`;
+  }else{info.textContent='';}
 }
 
-// ══════════════════════════════════════════════
-// UPLOAD
-// ══════════════════════════════════════════════
-function triggerUpload() { if (!S.file) document.getElementById('fileInput').click(); }
-function handleDragOver(e) { e.preventDefault(); document.getElementById('uploadZone').classList.add('dragover'); }
-function handleDragLeave() { document.getElementById('uploadZone').classList.remove('dragover'); }
-function handleDrop(e) { e.preventDefault(); document.getElementById('uploadZone').classList.remove('dragover'); if(e.dataTransfer.files[0]) processFile(e.dataTransfer.files[0]); }
-function handleFileChange(e) { if(e.target.files[0]) processFile(e.target.files[0]); }
-
-function removeFile() {
-  S.file = null; S.dadosDoc = null;
-  document.getElementById('fileInput').value = '';
-  const z = document.getElementById('uploadZone');
-  z.className = 'uz'; z.onclick = triggerUpload;
-  ['uIdle'].forEach(id => document.getElementById(id).classList.remove('hidden'));
-  ['uLoad','uDone'].forEach(id => document.getElementById(id).classList.add('hidden'));
+// ══ UPLOAD ══
+function triggerUpload(){if(!S.file)document.getElementById('fileInput').click()}
+function handleDragOver(e){e.preventDefault();document.getElementById('uploadZone').classList.add('dragover')}
+function handleDragLeave(){document.getElementById('uploadZone').classList.remove('dragover')}
+function handleDrop(e){e.preventDefault();document.getElementById('uploadZone').classList.remove('dragover');if(e.dataTransfer.files[0])processFile(e.dataTransfer.files[0])}
+function handleFileChange(e){if(e.target.files[0])processFile(e.target.files[0])}
+function removeFile(){
+  S.file=null;S.dadosDoc=null;S.parcelas=[];
+  document.getElementById('fileInput').value='';
+  const z=document.getElementById('uploadZone');z.className='uz';z.onclick=triggerUpload;
+  document.getElementById('uIdle').classList.remove('hidden');
+  ['uLoad','uDone'].forEach(id=>document.getElementById(id).classList.add('hidden'));
   document.getElementById('removeBtn').classList.add('hidden');
   document.getElementById('previewCard').classList.add('hidden');
   document.getElementById('btn0Next').classList.add('hidden');
   document.getElementById('uploadError').classList.add('hidden');
 }
 
-async function processFile(f) {
-  const TIPOS = ['application/pdf','image/png','image/jpeg','image/jpg',
+async function processFile(f){
+  const TIPOS=['application/pdf','image/png','image/jpeg','image/jpg',
     'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
     'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet','text/csv','application/msword'];
-  const errEl = document.getElementById('uploadError');
-  if (!TIPOS.includes(f.type) && !/\.(pdf|png|jpg|jpeg|docx|xlsx|csv)$/i.test(f.name)) {
-    errEl.textContent = '⚠️ Tipo não suportado. Use PDF, imagem, DOCX, XLSX ou CSV.';
-    errEl.classList.remove('hidden'); return;
+  const errEl=document.getElementById('uploadError');
+  if(!TIPOS.includes(f.type)&&!/\.(pdf|png|jpg|jpeg|docx|xlsx|csv)$/i.test(f.name)){
+    errEl.textContent='⚠️ Tipo não suportado. Use PDF, imagem, DOCX, XLSX ou CSV.';errEl.classList.remove('hidden');return;
   }
-  if (f.size > 20*1024*1024) { errEl.textContent = '⚠️ Arquivo muito grande. Limite: 20MB.'; errEl.classList.remove('hidden'); return; }
-  errEl.classList.add('hidden'); S.file = f;
-  if (!S.apiKey) { showModal(() => doExtract(f)); } else { doExtract(f); }
+  if(f.size>20*1024*1024){errEl.textContent='⚠️ Arquivo muito grande. Limite: 20MB.';errEl.classList.remove('hidden');return;}
+  errEl.classList.add('hidden');S.file=f;
+  doExtract(f);
 }
 
-async function doExtract(f) {
-  const z = document.getElementById('uploadZone');
-  z.className = 'uz loading'; z.onclick = null;
+async function doExtract(f){
+  const z=document.getElementById('uploadZone');
+  z.className='uz loading';z.onclick=null;
   document.getElementById('uIdle').classList.add('hidden');
   document.getElementById('uLoad').classList.remove('hidden');
   document.getElementById('removeBtn').classList.add('hidden');
 
-  let conteudo = '';
-  try {
-    if (f.type==='text/csv'||f.name.endsWith('.csv')) conteudo = (await f.text()).substring(0,3000);
-    else conteudo = `[Arquivo: ${f.name}, Tipo: ${f.type}, Tamanho: ${(f.size/1024).toFixed(1)}KB]`;
-  } catch(e) { conteudo = `[${f.name}]`; }
+  // Animação de progresso
+  let prog=5;
+  const progEl=document.getElementById('progressFill');
+  const progInt=setInterval(()=>{prog=Math.min(prog+2,85);progEl.style.width=prog+'%'},300);
 
-  let dados = null;
-  if (S.apiKey) {
-    try {
-      const resp = await fetch('https://api.anthropic.com/v1/messages', {
+  // Lê conteúdo
+  let conteudo='';
+  let isBase64=false;
+  let mediaType='';
+  try{
+    if(f.type==='text/csv'||f.name.endsWith('.csv')){
+      conteudo=(await f.text()).substring(0,4000);
+    }else if(f.type.startsWith('image/')||f.type==='application/pdf'){
+      // Converte para base64 para enviar como documento/imagem
+      conteudo=await new Promise((res,rej)=>{
+        const r=new FileReader();
+        r.onload=()=>res(r.result.split(',')[1]);
+        r.onerror=rej;r.readAsDataURL(f);
+      });
+      isBase64=true;
+      mediaType=f.type==='application/pdf'?'application/pdf':f.type;
+    }else{
+      conteudo=`[Arquivo: ${f.name}, Tipo: ${f.type}]`;
+    }
+  }catch(e){conteudo=`[${f.name}]`;}
+
+  document.getElementById('uLoadMsg').textContent='IA analisando conteúdo...';
+  document.getElementById('uLoadSub').textContent='Extraindo parcelas, valores e datas';
+
+  let dados=null;
+  try{
+    // Monta o conteúdo da mensagem para a API
+    let msgContent;
+    if(isBase64&&mediaType==='application/pdf'){
+      msgContent=[
+        {type:'document',source:{type:'base64',media_type:'application/pdf',data:conteudo}},
+        {type:'text',text:`Você está analisando um documento jurídico/financeiro brasileiro de cálculo de débitos. Leia TODO o conteúdo e extraia TODAS as linhas/parcelas — documentos podem ter 50-100 linhas, não omita nenhuma.
+
+REGRAS:
+1. Extraia CADA linha da tabela como parcela separada com sua data inicial e valor principal (primeira coluna R$)
+2. NÃO use valores atualizados ou totais — apenas o valor original de cada parcela
+3. Converta datas DD/MM/AAAA para YYYY-MM-DD
+4. Índice: leia o cabeçalho do documento (IPCA, SELIC, IGPM, TR, INPC, IPCAE)
+5. Se houver "JUROS SELIC" no cabeçalho, use indice SELIC
+6. Data final: a data mais recente mencionada como referência (ex: "26/05/2026")
+7. Honorários: percentual mencionado (ex: "Honorários (10%)" = 10.0)
+8. Descrição: tipo do item (Ressarcimento, Danos morais, etc)
+
+Responda APENAS com JSON puro sem texto extra:
+{"modo":"multiplas","indice":"IPCA","dataFinal":"YYYY-MM-DD","tipoJuros":"simples","taxaJuros":1.0,"multa":0.0,"honorarios":10.0,"parcelas":[{"descricao":"Ressarcimento","dataInicial":"2020-06-02","valor":20.00}],"observacoes":"resumo","confianca":"alta","dadosIdentificados":["X parcelas extraidas"]}`}
+      ];
+    }else if(isBase64){
+      msgContent=[
+        {type:'image',source:{type:'base64',media_type:mediaType,data:conteudo}},
+        {type:'text',text:`Analise esta imagem de documento jurídico/financeiro. Extraia TODAS as parcelas, valores e datas. Responda APENAS com JSON. Formato: {"modo":"multiplas","indice":"IPCA","dataFinal":"YYYY-MM-DD","tipoJuros":"simples","taxaJuros":1.0,"multa":0.0,"honorarios":0.0,"parcelas":[{"descricao":"...","dataInicial":"YYYY-MM-DD","valor":0.00}],"observacoes":"...","confianca":"alta|media|baixa","dadosIdentificados":[]}`}
+      ];
+    }else{
+      msgContent=`Analise este conteúdo e extraia dados para atualização monetária. Arquivo: ${f.name}\nConteúdo: ${conteudo}\n\nResponda APENAS com JSON: {"modo":"multiplas","indice":"IPCA","dataFinal":"YYYY-MM-DD","tipoJuros":"simples","taxaJuros":1.0,"multa":0.0,"honorarios":0.0,"parcelas":[{"descricao":"...","dataInicial":"YYYY-MM-DD","valor":0.00}],"observacoes":"...","confianca":"alta|media|baixa","dadosIdentificados":[]}`;
+    }
+
+    const resp=await fetch('https://api.anthropic.com/v1/messages',{
+      method:'POST',
+      headers:{'Content-Type':'application/json','x-api-key':S.apiKey,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
+      body:JSON.stringify({
+        model:'claude-opus-4-6',max_tokens:8000,
+        system:'Você é especialista em análise de documentos jurídicos e financeiros brasileiros, especialmente planilhas de cálculo de débitos judiciais. Sua tarefa é extrair TODAS as linhas/parcelas presentes no documento, sem omitir nenhuma. Documentos podem ter 50-100 parcelas — extraia todas. Responda APENAS com JSON válido, sem texto antes ou depois, sem backticks, sem markdown.',
+        messages:[{role:'user',content:msgContent}]
+      })
+    });
+    const data=await resp.json();
+    const txt=data.content?.find(b=>b.type==='text')?.text||'{}';
+    dados=JSON.parse(txt.replace(/```json|```/g,'').trim());
+  }catch(e){dados=null;}
+
+  clearInterval(progInt);progEl.style.width='100%';
+
+  // Log para debug — mostra o que a API retornou
+  if(dados){console.log('IA extraiu:',dados.parcelas?.length,'parcelas');}
+
+  if(!dados||!dados.parcelas||dados.parcelas.length===0){
+    // Tenta segunda chamada com prompt ainda mais direto
+    try{
+      const resp2=await fetch('https://api.anthropic.com/v1/messages',{
         method:'POST',
         headers:{'Content-Type':'application/json','x-api-key':S.apiKey,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
-        body: JSON.stringify({
-          model:'claude-sonnet-4-20250514', max_tokens:1000,
-          system:`Você analisa documentos jurídicos e financeiros. Extraia dados para atualização monetária. Responda APENAS JSON válido sem texto extra nem backticks. Formato: {"textoExtraido":"...","valorOriginal":0.00,"dataInicial":"YYYY-MM-DD ou null","dataFinal":"YYYY-MM-DD ou null","indice":"IPCA|INPC|IGPM|SELIC|CDI|POUPANCA|null","taxaJuros":1.0,"tipoJuros":"simples|compostos","multa":0.0,"observacoes":"...","confianca":"alta|media|baixa","dadosIdentificados":[]}`,
-          messages:[{role:'user',content:`Analise:\nArquivo: ${f.name}\nConteúdo: ${conteudo}\n\nSe binário, simule extração realista de documento jurídico.`}]
+        body:JSON.stringify({
+          model:'claude-opus-4-6',max_tokens:8000,
+          messages:[{role:'user',content:[
+            {type:'document',source:{type:'base64',media_type:'application/pdf',data:conteudo}},
+            {type:'text',text:'Liste TODAS as linhas desta tabela de débitos. Para cada linha extraia: descricao, dataInicial (YYYY-MM-DD), valor (número). Responda JSON puro: {"indice":"IPCA","dataFinal":"YYYY-MM-DD","tipoJuros":"simples","taxaJuros":1,"multa":0,"honorarios":10,"parcelas":[{"descricao":"...","dataInicial":"YYYY-MM-DD","valor":0.00}]}'}
+          ]}]
         })
       });
-      const data = await resp.json();
-      const txt = data.content?.find(b=>b.type==='text')?.text||'{}';
-      dados = JSON.parse(txt.replace(/```json|```/g,'').trim());
-    } catch(e) { dados = null; }
+      const d2=await resp2.json();
+      const t2=d2.content?.find(b=>b.type==='text')?.text||'{}';
+      dados=JSON.parse(t2.replace(/```json|```/g,'').trim());
+      console.log('Segunda tentativa:',dados.parcelas?.length,'parcelas');
+    }catch(e2){dados=null;}
   }
 
-  if (!dados) {
-    dados = {
-      textoExtraido:`Documento: ${f.name}\n\nDados de demonstração. Forneça sua API key Anthropic para extração real com IA.`,
-      valorOriginal:15000.00, dataInicial:'2022-01-01',
+  if(!dados||!dados.parcelas||dados.parcelas.length===0){
+    dados={
+      modo:'multiplas',indice:'IPCA',
       dataFinal:new Date().toISOString().split('T')[0],
-      indice:'IPCA', taxaJuros:1.0, tipoJuros:'simples', multa:2.0,
-      observacoes:'Dados de exemplo — forneça API key para extração automática real.',
-      confianca:'baixa', dadosIdentificados:['Arquivo recebido','Dados de demonstração']
+      tipoJuros:'simples',taxaJuros:1.0,multa:0,honorarios:0,
+      parcelas:[{descricao:'Parcela 1',dataInicial:'',valor:0}],
+      observacoes:'Extração automática não identificou parcelas. Adicione manualmente clicando em "+ Adicionar linha" na próxima tela.',
+      confianca:'baixa',dadosIdentificados:['Arquivo recebido — preenchimento manual necessário']
     };
   }
-  S.dadosDoc = dados;
 
+  // Normaliza datas
+  dados.parcelas=dados.parcelas.map(p=>({...p,dataInicial:parseDate(p.dataInicial)||''}));
+  if(dados.dataFinal)dados.dataFinal=parseDate(dados.dataFinal);
+  S.dadosDoc=dados;
+
+  // UI
   document.getElementById('uLoad').classList.add('hidden');
   document.getElementById('uDone').classList.remove('hidden');
-  z.className = 'uz has-file';
-  const icons = {pdf:'📕',png:'🖼️',jpg:'🖼️',jpeg:'🖼️',docx:'📘',doc:'📘',xlsx:'📗',xls:'📗',csv:'📊'};
-  const ext = f.name.split('.').pop().toLowerCase();
-  document.getElementById('fileIcon').textContent = icons[ext]||'📄';
-  document.getElementById('fileName').textContent = f.name;
-  document.getElementById('fileSize').textContent = (f.size/1024).toFixed(1)+' KB';
+  z.className='uz has-file';
+  const icons={pdf:'📕',png:'🖼️',jpg:'🖼️',jpeg:'🖼️',docx:'📘',xlsx:'📗',csv:'📊'};
+  const ext=f.name.split('.').pop().toLowerCase();
+  document.getElementById('fileIcon').textContent=icons[ext]||'📄';
+  document.getElementById('fileName').textContent=f.name;
+  document.getElementById('fileSize').textContent=(f.size/1024).toFixed(1)+' KB';
   document.getElementById('removeBtn').classList.remove('hidden');
 
-  document.getElementById('prevText').textContent = dados.textoExtraido||'';
-  const confMap = {alta:'bd-green',media:'bd-amber',baixa:'bd-gray'};
-  const cb = document.getElementById('confBadge');
-  cb.className = 'badge '+(confMap[dados.confianca]||'bd-gray');
-  cb.textContent = 'Confiança '+(dados.confianca||'–');
-  document.getElementById('tagsRow').innerHTML = (dados.dadosIdentificados||[]).map(t=>`<span class="badge bd-blue">${t}</span>`).join('');
+  // Preview
+  const np=dados.parcelas.length;
+  document.getElementById('prevText').textContent=
+    `${np} parcela${np>1?'s':''} identificada${np>1?'s':''}\nÍndice: ${dados.indice||'–'} | Data final: ${fmtDate(dados.dataFinal)}\n\n${dados.observacoes||''}`;
+
+  const modoBadge=document.getElementById('modoBadge');
+  modoBadge.className='badge '+(np>1?'bd-amber':'bd-navy');
+  modoBadge.textContent=np>1?`${np} parcelas`:'1 valor';
+
+  const confMap={alta:'bd-green',media:'bd-amber',baixa:'bd-gray'};
+  const cb=document.getElementById('confBadge');
+  cb.className='badge '+(confMap[dados.confianca]||'bd-gray');
+  cb.textContent='Confiança '+(dados.confianca||'–');
+
+  document.getElementById('tagsRow').innerHTML=(dados.dadosIdentificados||[]).map(t=>`<span class="badge bd-blue">${t}</span>`).join('');
   document.getElementById('previewCard').classList.remove('hidden');
   document.getElementById('btn0Next').classList.remove('hidden');
 }
 
-function goToStep1() {
-  const d = S.dadosDoc||{};
-  document.getElementById('f_valor').value = d.valorOriginal||'';
-  document.getElementById('f_dataInicial').value = d.dataInicial||'';
-  document.getElementById('f_dataFinal').value = d.dataFinal||new Date().toISOString().split('T')[0];
-  document.getElementById('f_taxaJuros').value = d.taxaJuros??1.0;
-  document.getElementById('f_tipoJuros').value = d.tipoJuros||'simples';
-  document.getElementById('f_multa').value = d.multa??0;
-  document.getElementById('f_obs').value = d.observacoes||'';
-  if (d.indice && INDICES_CFG[d.indice]) S.indice = d.indice;
-  renderIndiceGrid(S.indice); selectIndice(S.indice);
+function goToStep1(){
+  const d=S.dadosDoc||{};
+  document.getElementById('f_dataFinal').value=d.dataFinal||new Date().toISOString().split('T')[0];
+  document.getElementById('f_taxaJuros').value=d.taxaJuros??1;
+  document.getElementById('f_tipoJuros').value=d.tipoJuros||'simples';
+  document.getElementById('f_multa').value=d.multa??0;
+  document.getElementById('f_honorarios').value=d.honorarios??0;
+  if(d.indice&&INDICES_CFG[d.indice])S.indice=d.indice;
+  renderIndiceGrid(S.indice);selectIndice(S.indice);
+
+  S.parcelas=(d.parcelas||[{descricao:'Parcela 1',dataInicial:'',valor:0}]).map((p,i)=>({...p,id:i}));
+  renderParcelas();
   validateStep1();
   goToStep(1);
 }
 
-function validateStep1() {
-  const val = document.getElementById('f_valor').value;
-  const di = document.getElementById('f_dataInicial').value;
-  const df = document.getElementById('f_dataFinal').value;
-  const missing = [];
-  if (!val) missing.push('Valor original');
-  if (!di) missing.push('Data inicial');
-  if (!df) missing.push('Data final');
-  const al = document.getElementById('missingAlert');
-  if (missing.length) {
-    al.innerHTML = `⚠️ <strong>Campos obrigatórios:</strong> ${missing.join(', ')}`;
-    al.classList.remove('hidden');
-    document.getElementById('btn1Next').disabled = true;
-  } else {
-    al.classList.add('hidden');
-    document.getElementById('btn1Next').disabled = false;
+// ══ PARCELAS EDITOR ══
+function renderParcelas(){
+  const c=document.getElementById('parcelasContainer');
+  document.getElementById('parcelasTitle').textContent=`📋 Parcelas identificadas (${S.parcelas.length})`;
+  c.innerHTML='';
+  S.parcelas.forEach((p,i)=>{
+    const row=document.createElement('div');row.className='parcela-row';
+    row.innerHTML=`
+      <div>
+        <div class="parcela-num">#${i+1}</div>
+        <input type="text" placeholder="Descrição (ex: Ressarcimento, Danos morais)" value="${p.descricao||''}" oninput="updateParcela(${i},'descricao',this.value)">
+      </div>
+      <div>
+        <label class="fl">Data inicial</label>
+        <input type="date" value="${p.dataInicial||''}" oninput="updateParcela(${i},'dataInicial',this.value);validateStep1()">
+      </div>
+      <div>
+        <label class="fl">Valor (R$)</label>
+        <input type="number" step="0.01" min="0" placeholder="0,00" value="${p.valor||''}" oninput="updateParcela(${i},'valor',parseFloat(this.value)||0);validateStep1()">
+      </div>
+      <div style="display:flex;align-items:end;padding-bottom:1px">
+        <button class="btn btn-danger btn-sm" onclick="removerParcela(${i})" ${S.parcelas.length<=1?'disabled':''}>✕</button>
+      </div>`;
+    c.appendChild(row);
+  });
+}
+function updateParcela(i,k,v){S.parcelas[i][k]=v;}
+function adicionarParcela(){S.parcelas.push({descricao:'',dataInicial:'',valor:0,id:Date.now()});renderParcelas();validateStep1();}
+function removerParcela(i){if(S.parcelas.length>1){S.parcelas.splice(i,1);renderParcelas();validateStep1();}}
+
+function validateStep1(){
+  const df=document.getElementById('f_dataFinal').value;
+  const missing=[];
+  if(!df)missing.push('Data final');
+  S.parcelas.forEach((p,i)=>{
+    if(!p.dataInicial)missing.push(`Data inicial #${i+1}`);
+    if(!p.valor||p.valor<=0)missing.push(`Valor #${i+1}`);
+  });
+  const al=document.getElementById('missingAlert');
+  if(missing.length){
+    al.innerHTML=`⚠️ <strong>Campos obrigatórios:</strong> ${missing.slice(0,3).join(', ')}${missing.length>3?` e mais ${missing.length-3}`:''}`;
+    al.classList.remove('hidden');document.getElementById('btn1Next').disabled=true;
+  }else{
+    al.classList.add('hidden');document.getElementById('btn1Next').disabled=false;
   }
 }
 
-// ══════════════════════════════════════════════
-// CÁLCULO COM FATORES REAIS DO BCB
-// ══════════════════════════════════════════════
-function fmtBRL(v) { return new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(v||0); }
-function fmtDate(d) { if(!d) return '–'; const [y,m,dia]=d.split('-'); return `${dia}/${m}/${y}`; }
-function monthsDiff(d1,d2) { const a=new Date(d1),b=new Date(d2); return (b.getFullYear()-a.getFullYear())*12+(b.getMonth()-a.getMonth()); }
-
-async function goToStep2() {
-  const btn = document.getElementById('btn1Next');
-  btn.disabled = true;
-  btn.innerHTML = '<span class="spin">⏳</span> Buscando fatores no BCB...';
-
-  const form = {
-    valorOriginal: parseFloat(document.getElementById('f_valor').value),
-    dataInicial: document.getElementById('f_dataInicial').value,
-    dataFinal: document.getElementById('f_dataFinal').value,
-    indice: S.indice,
-    taxaJuros: document.getElementById('f_taxaJuros').value,
-    tipoJuros: document.getElementById('f_tipoJuros').value,
-    multa: document.getElementById('f_multa').value,
-    observacoes: document.getElementById('f_obs').value,
-    taxaCustom: document.getElementById('f_taxaCustom').value,
+// ══ CÁLCULO PRINCIPAL ══
+async function executarCalculo(){
+  const form={
+    dataFinal:document.getElementById('f_dataFinal').value,
+    indice:S.indice,
+    tipoJuros:document.getElementById('f_tipoJuros').value,
+    taxaJuros:parseFloat(document.getElementById('f_taxaJuros').value)||0,
+    multa:parseFloat(document.getElementById('f_multa').value)||0,
+    honorarios:parseFloat(document.getElementById('f_honorarios').value)||0,
+    taxaCustom:document.getElementById('f_taxaCustom').value,
   };
-  S.form = form;
-
-  // Tenta buscar fatores mensais reais do BCB para o período
-  let fatoresMensais = [];
-  let usouBCBReal = false;
-  if (form.indice !== 'PERSONALIZADO' && INDICES_CFG[form.indice].sgs) {
-    try {
-      const raw = await fetchFatoresPeriodo(INDICES_CFG[form.indice].sgs, form.dataInicial, form.dataFinal);
-      if (raw && raw.length > 0) {
-        fatoresMensais = raw.map(r => ({
-          periodo: r.data.substring(3), // MM/AAAA
-          valor: parseFloat(r.valor.replace(',','.'))
-        }));
-        usouBCBReal = true;
-      }
-    } catch(e) { /* fallback abaixo */ }
-  }
-
-  S.resultado = calcular(form, fatoresMensais, usouBCBReal);
-  S.resultado.usouBCBReal = usouBCBReal;
-  S.resultado.fatoresMensais = fatoresMensais;
-
-  renderStep2();
-  btn.disabled = false;
-  btn.textContent = 'Calcular atualização →';
+  S.form=form;
   goToStep(2);
-}
 
-function calcular(form, fatoresMensais, usouBCBReal) {
-  const meses = monthsDiff(form.dataInicial, form.dataFinal);
-  const anos = meses / 12;
+  const statusEl=document.getElementById('calcStatus');
+  const progEl=document.getElementById('calcProgress');
+  const detalheEl=document.getElementById('calcDetalhe');
 
-  let valorCorrigido, correcaoMonetaria, memoria = [];
+  // Busca fatores reais do BCB para o período de cada parcela
+  const sgs=INDICES_CFG[form.indice]?.sgs;
+  const indiceNome=INDICES_CFG[form.indice]?.nome||form.indice;
 
-  if (usouBCBReal && fatoresMensais.length > 0) {
-    // Cálculo real: compõe os fatores mensais do BCB
-    let fatorAcum = 1;
-    let saldo = form.valorOriginal;
-    fatoresMensais.forEach(f => {
-      const fatorMes = 1 + f.valor / 100;
-      fatorAcum *= fatorMes;
-      const corr = saldo * (f.valor / 100);
-      saldo += corr;
-      memoria.push({ periodo: f.periodo, fator: fatorMes.toFixed(6), correcao: corr, saldo });
-    });
-    valorCorrigido = form.valorOriginal * fatorAcum;
-    correcaoMonetaria = valorCorrigido - form.valorOriginal;
-  } else {
-    // Fallback: taxa mensal de referência
-    const taxaAnual = form.indice === 'PERSONALIZADO'
-      ? parseFloat(form.taxaCustom || 0)
-      : (S.taxas[form.indice]?.valor || 0.5) * 12; // converte mensal→anual
-    const taxaMensal = Math.pow(1 + taxaAnual / 100, 1/12) - 1;
-    let saldo = form.valorOriginal;
-    const [y0,m0] = form.dataInicial.split('-').map(Number);
-    const periodos = Math.min(meses, 360);
-    for (let i = 1; i <= periodos; i++) {
-      const mesAt = ((m0-1+i)%12)+1;
-      const anoAt = y0+Math.floor((m0-1+i)/12);
-      const corr = saldo * taxaMensal;
-      saldo += corr;
-      memoria.push({ periodo: String(mesAt).padStart(2,'0')+'/'+anoAt, fator:(1+taxaMensal).toFixed(6), correcao:corr, saldo });
+  // Coleta todas as datas únicas para buscar fatores
+  const datasUnicas=[...new Set(S.parcelas.map(p=>p.dataInicial))].sort();
+  const dataMinima=datasUnicas[0];
+
+  statusEl.textContent=`Buscando fatores reais do ${indiceNome} no Banco Central...`;
+  progEl.style.width='15%';
+
+  let fatoresGlobais=[];
+  let usouBCB=false;
+
+  if(sgs){
+    try{
+      detalheEl.textContent=`Consultando BCB SGS série ${sgs} de ${fmtDate(dataMinima)} a ${fmtDate(form.dataFinal)}`;
+      const raw=await fetchFatoresPeriodo(sgs,dataMinima,form.dataFinal);
+      if(raw&&raw.length>0){
+        fatoresGlobais=raw.map(r=>({
+          data:r.data, // DD/MM/AAAA
+          mesAno:r.data.substring(3), // MM/AAAA
+          valor:parseFloat(r.valor.replace(',','.'))
+        }));
+        usouBCB=true;
+        detalheEl.textContent=`✅ ${fatoresGlobais.length} fatores mensais reais obtidos do BCB`;
+      }
+    }catch(e){
+      detalheEl.textContent='BCB offline — usando taxa de referência';
     }
-    valorCorrigido = saldo;
-    correcaoMonetaria = valorCorrigido - form.valorOriginal;
   }
+  progEl.style.width='50%';
 
-  // Juros
-  const taxaJurosMensal = parseFloat(form.taxaJuros || 0) / 100;
-  let valorJuros = 0;
-  if (form.tipoJuros === 'simples') {
-    valorJuros = valorCorrigido * taxaJurosMensal * meses;
-  } else {
-    valorJuros = valorCorrigido * (Math.pow(1 + taxaJurosMensal, meses) - 1);
-  }
+  // Calcula cada parcela
+  statusEl.textContent=`Calculando ${S.parcelas.length} parcela${S.parcelas.length>1?'s':''}...`;
+  const resultadosParcelas=[];
 
-  const valorMulta = valorCorrigido * (parseFloat(form.multa || 0) / 100);
-  const totalAtualizado = valorCorrigido + valorJuros + valorMulta;
+  S.parcelas.forEach((p,i)=>{
+    progEl.style.width=`${50+Math.round((i/S.parcelas.length)*40)}%`;
+    detalheEl.textContent=`Parcela ${i+1}/${S.parcelas.length}: ${p.descricao||'#'+(i+1)}`;
 
-  // Taxa efetiva para exibição
-  const taxaEfetiva = fatoresMensais.length > 0
-    ? (fatoresMensais.reduce((a,f) => a*(1+f.valor/100), 1) - 1) * 100
-    : null;
+    const meses=monthsDiff(p.dataInicial,form.dataFinal);
 
-  return { valorCorrigido, correcaoMonetaria, valorJuros, valorMulta, totalAtualizado, meses, anos, memoria, taxaEfetiva };
-}
+    let fatorCorrecao=1;
+    let memoriaFatores=[];
 
-function renderStep2() {
-  const form = S.form, r = S.resultado;
-  const inome = INDICES_CFG[form.indice]?.nome || form.indice;
+    if(usouBCB&&fatoresGlobais.length>0){
+      // Filtra fatores a partir da data inicial desta parcela
+      const diAno=p.dataInicial.substring(0,7); // YYYY-MM
+      const dfAno=form.dataFinal.substring(0,7);
+      const fatorsDaParcela=fatoresGlobais.filter(f=>{
+        const [d,m,a]=f.data.split('/');
+        const mesAnoFator=`${a}-${m}`;
+        return mesAnoFator>=diAno&&mesAnoFator<=dfAno;
+      });
+      if(fatorsDaParcela.length>0){
+        fatorsDaParcela.forEach(f=>{
+          const fat=1+f.valor/100;
+          fatorCorrecao*=fat;
+          memoriaFatores.push({periodo:f.mesAno,fator:fat.toFixed(6),taxa:f.valor});
+        });
+      }else{
+        // fallback taxa mensal
+        const tm=INDICES_CFG[form.indice].fallback/100;
+        fatorCorrecao=Math.pow(1+tm,meses);
+      }
+    }else{
+      // Fallback: taxa mensal de referência
+      const taxaM=(S.taxas[form.indice]?.valor||INDICES_CFG[form.indice].fallback)/100;
+      fatorCorrecao=Math.pow(1+taxaM,meses);
+    }
 
-  document.getElementById('step2Sub').textContent =
-    `Período: ${fmtDate(form.dataInicial)} a ${fmtDate(form.dataFinal)} — ${r.meses} meses | Índice: ${inome}`;
+    const valorCorrigido=p.valor*fatorCorrecao;
+    const correcaoMonetaria=valorCorrigido-p.valor;
+    const taxaJurosMensal=form.taxaJuros/100;
+    const valorJuros=form.tipoJuros==='simples'
+      ?valorCorrigido*taxaJurosMensal*meses
+      :valorCorrigido*(Math.pow(1+taxaJurosMensal,meses)-1);
+    const valorMulta=valorCorrigido*(form.multa/100);
+    const totalParcela=valorCorrigido+valorJuros+valorMulta;
 
-  const taxaInfo = document.getElementById('taxaFontInfo');
-  if (r.usouBCBReal) {
-    taxaInfo.innerHTML = `✅ <strong>Cálculo com fatores reais do Banco Central</strong> — ${r.fatoresMensais.length} fatores mensais reais do ${inome} utilizados. Correção acumulada efetiva: <strong>${r.taxaEfetiva?.toFixed(4).replace('.',',')||'–'}%</strong>`;
-    taxaInfo.classList.remove('hidden');
-  } else {
-    taxaInfo.innerHTML = `⚠️ <strong>API BCB offline ou período sem dados</strong> — cálculo usando taxa de referência mensal.`;
-    taxaInfo.classList.remove('hidden');
-  }
+    resultadosParcelas.push({
+      ...p,num:i+1,meses,fatorCorrecao,
+      valorCorrigido,correcaoMonetaria,valorJuros,valorMulta,totalParcela,memoriaFatores
+    });
+  });
 
-  document.getElementById('m_orig').textContent = fmtBRL(form.valorOriginal);
-  document.getElementById('m_corr').textContent = fmtBRL(r.valorCorrigido);
-  document.getElementById('m_corrSub').textContent = 'Correção: '+fmtBRL(r.correcaoMonetaria);
-  document.getElementById('m_juros').textContent = fmtBRL(r.valorJuros);
-  document.getElementById('m_jurosSub').textContent = form.taxaJuros+'% a.m. ('+form.tipoJuros+')';
-  document.getElementById('m_multa').textContent = fmtBRL(r.valorMulta);
-  document.getElementById('m_multaSub').textContent = form.multa+'% sobre valor corrigido';
-  document.getElementById('m_total').textContent = fmtBRL(r.totalAtualizado);
-  document.getElementById('m_totalSub').textContent =
-    `Variação total: +${((r.totalAtualizado/form.valorOriginal-1)*100).toFixed(2)}% em ${r.meses} meses`;
+  progEl.style.width='95%';
+  statusEl.textContent='Consolidando resultado...';
 
-  const tb = document.getElementById('memoriaPreview');
-  tb.innerHTML = r.memoria.slice(0,8).map(m =>
-    `<tr><td style="font-family:monospace">${m.periodo}</td><td style="font-family:monospace;color:#64748b">${m.fator}</td><td class="tdr td-g">${fmtBRL(m.correcao)}</td><td class="tdr td-bold">${fmtBRL(m.saldo)}</td></tr>`
-  ).join('');
-  const more = document.getElementById('memoriaMore');
-  if (r.memoria.length > 8) { more.textContent=`+ ${r.memoria.length-8} períodos no relatório completo`; more.classList.remove('hidden'); }
-  else { more.classList.add('hidden'); }
-}
+  // Totais
+  const totalOriginal=resultadosParcelas.reduce((a,p)=>a+p.valor,0);
+  const totalCorrigido=resultadosParcelas.reduce((a,p)=>a+p.valorCorrigido,0);
+  const totalCorrecao=resultadosParcelas.reduce((a,p)=>a+p.correcaoMonetaria,0);
+  const totalJuros=resultadosParcelas.reduce((a,p)=>a+p.valorJuros,0);
+  const totalMulta=resultadosParcelas.reduce((a,p)=>a+p.valorMulta,0);
+  const totalDevido=resultadosParcelas.reduce((a,p)=>a+p.totalParcela,0);
+  const valorHonorarios=totalDevido*(form.honorarios/100);
+  const totalFinal=totalDevido+valorHonorarios;
+  const fatorMedio=totalCorrigido/totalOriginal;
 
-function goToStep3() {
-  const form = S.form, r = S.resultado;
-  const now = new Date().toLocaleDateString('pt-BR',{day:'2-digit',month:'long',year:'numeric'});
-  document.getElementById('reportDate').textContent = 'Gerado em '+now;
+  S.resultado={
+    parcelas:resultadosParcelas,
+    totalOriginal,totalCorrigido,totalCorrecao,totalJuros,totalMulta,
+    totalDevido,valorHonorarios,totalFinal,fatorMedio,
+    usouBCB,indiceNome,
+    nParcelas:S.parcelas.length
+  };
 
-  if (form.observacoes) {
-    document.getElementById('reportObs').textContent = form.observacoes;
-    document.getElementById('obsCard').classList.remove('hidden');
-  }
-
-  const inome = INDICES_CFG[form.indice]?.nome || form.indice;
-  const taxaStr = r.usouBCBReal
-    ? `${inome} real BCB (${r.fatoresMensais?.length||0} fatores reais)`
-    : `${inome} taxa de referência`;
-
-  const params = [
-    ['Valor original', fmtBRL(form.valorOriginal)],
-    ['Data inicial', fmtDate(form.dataInicial)],
-    ['Data final', fmtDate(form.dataFinal)],
-    ['Período', `${r.meses} meses (${r.anos.toFixed(2)} anos)`],
-    ['Índice de correção', taxaStr],
-    ['Correção acumulada efetiva', r.taxaEfetiva ? r.taxaEfetiva.toFixed(4).replace('.',',')+'%' : '–'],
-    ['Tipo de juros', form.tipoJuros],
-    ['Taxa de juros (a.m.)', form.taxaJuros+'%'],
-    ['Multa', form.multa+'%'],
-  ];
-  document.getElementById('reportParams').querySelector('tbody').innerHTML =
-    params.map(([k,v])=>`<tr><td style="color:#64748b">${k}</td><td style="text-align:right;font-weight:600">${v}</td></tr>`).join('');
-
-  const calc = [
-    ['Valor corrigido',fmtBRL(r.valorCorrigido),'td-b'],
-    ['(+) Correção monetária',fmtBRL(r.correcaoMonetaria),'td-b'],
-    ['(+) Juros',fmtBRL(r.valorJuros),'td-a'],
-    ['(+) Multa',fmtBRL(r.valorMulta),''],
-    ['= TOTAL ATUALIZADO',fmtBRL(r.totalAtualizado),'td-g td-bold'],
-  ];
-  document.getElementById('reportCalc').querySelector('tbody').innerHTML =
-    calc.map(([k,v,cls],i)=>`<tr class="${i===4?'row-tot':''}"><td style="${i===4?'font-weight:800;color:#15803d':'color:#475569'}">${k}</td><td class="tdr ${cls}" style="${i===4?'font-size:14px':''}">${v}</td></tr>`).join('');
-
-  const metodo = r.usouBCBReal ? 'composição de fatores mensais reais BCB' : 'taxa mensal composta';
-  document.getElementById('reportFormula').innerHTML =
-    `Método: ${metodo}<br>` +
-    (r.usouBCBReal
-      ? `Vc = V₀ × Π(1 + fᵢ/100) para cada mês i<br>Fator acumulado: ${((r.valorCorrigido/form.valorOriginal)).toFixed(6)}`
-      : `Vc = V₀ × (1 + i_mensal)^n`) +
-    `<br>Juros ${form.tipoJuros} = Vc × [${form.tipoJuros==='simples'?'j × n':'(1+j)ⁿ - 1'}]<br>` +
-    `Multa = Vc × ${form.multa}%` +
-    `<div class="formula-total">Total = ${fmtBRL(r.valorCorrigido)} + ${fmtBRL(r.valorJuros)} + ${fmtBRL(r.valorMulta)} = ${fmtBRL(r.totalAtualizado)}</div>`;
-
-  document.getElementById('memoriaTitle').textContent =
-    `Memória de cálculo — ${r.memoria.length} períodos${r.usouBCBReal?' (fatores reais BCB)':' (taxa de referência)'}`;
-  document.getElementById('memoriaFull').innerHTML = r.memoria.map((m,i)=>
-    `<tr class="${i===r.memoria.length-1?'row-hi':''}">
-      <td style="color:#94a3b8">${i+1}</td>
-      <td style="font-family:monospace">${m.periodo}</td>
-      <td style="font-family:monospace;color:#64748b">${m.fator}</td>
-      <td class="tdr td-g">${fmtBRL(m.correcao)}</td>
-      <td class="tdr td-bold">${fmtBRL(m.saldo)}</td>
-    </tr>`
-  ).join('');
-
+  progEl.style.width='100%';
+  await new Promise(r=>setTimeout(r,400));
+  renderRelatorio();
   goToStep(3);
 }
 
-// ══════════════════════════════════════════════
-// EXPORT PDF
-// ══════════════════════════════════════════════
-async function exportPDF() {
-  const btn = document.getElementById('btnPDF');
-  btn.innerHTML = '<span class="spin">⏳</span> Gerando PDF...'; btn.disabled = true;
-  await new Promise(r=>setTimeout(r,300));
-  try {
-    const { jsPDF } = window.jspdf;
-    const doc = new jsPDF({orientation:'portrait',unit:'mm',format:'a4'});
-    const form = S.form, r = S.resultado;
-    const W=210, M=18;
-    const inome = INDICES_CFG[form.indice]?.nome || form.indice;
+// ══ RENDERIZA RELATÓRIO ══
+function renderRelatorio(){
+  const r=S.resultado,form=S.form;
+  const now=new Date().toLocaleDateString('pt-BR',{day:'2-digit',month:'long',year:'numeric'});
+  document.getElementById('reportDate').textContent=`Gerado em ${now} · ${r.nParcelas} parcela${r.nParcelas>1?'s':''}`;
 
-    // Header
-    doc.setFillColor(30,58,95);
-    doc.rect(0,0,W,30,'F');
-    doc.setTextColor(255,255,255);
-    doc.setFontSize(20);doc.setFont('helvetica','bold');doc.text('CorrigeMais',M,13);
-    doc.setFontSize(10);doc.setFont('helvetica','normal');doc.text('Relatório de Atualização Monetária',M,20);
-    const now = new Date().toLocaleDateString('pt-BR');
-    doc.text('Gerado em '+now,W-M,20,{align:'right'});
-    if (r.usouBCBReal) {
-      doc.setTextColor(134,239,172);doc.setFontSize(8);
-      doc.text('✓ Fatores reais BCB/SGS',W-M,27,{align:'right'});
-    }
+  // Métricas
+  const metrics=[
+    {label:'Valor original',val:fmtBRL(r.totalOriginal),cls:''},
+    {label:'Correção monetária',val:fmtBRL(r.totalCorrecao),sub:`Fator médio: ${r.fatorMedio.toFixed(4)}`,cls:'blue'},
+    {label:'Juros',val:fmtBRL(r.totalJuros),sub:`${form.taxaJuros}% a.m. ${form.tipoJuros}`,cls:'amber'},
+    {label:'Multa',val:fmtBRL(r.totalMulta),sub:`${form.multa}%`,cls:''},
+  ];
+  document.getElementById('metricsGrid').innerHTML=metrics.map(m=>
+    `<div class="mc ${m.cls}"><div class="mc-label">${m.label}</div><div class="mc-val">${m.val}</div>${m.sub?`<div class="mc-sub">${m.sub}</div>`:''}</div>`
+  ).join('');
 
-    let y=40;
-    const addTitle = (t) => { doc.setFontSize(11);doc.setFont('helvetica','bold');doc.setTextColor(30,58,95);doc.text(t,M,y);y+=6; };
-    const addRow = (k,v,colorV) => {
-      if(y>270){doc.addPage();y=18;}
-      doc.setFontSize(9);doc.setFont('helvetica','normal');
-      doc.setTextColor(100,116,139);doc.text(k+':',M,y);
-      doc.setTextColor(...(colorV||[30,41,59]));doc.text(v,W-M,y,{align:'right'});y+=6;
-    };
+  document.getElementById('r_total').textContent=fmtBRL(r.totalFinal);
+  document.getElementById('r_totalSub').textContent=
+    `${r.nParcelas} parcelas · Variação: +${((r.totalFinal/r.totalOriginal-1)*100).toFixed(2)}%`+
+    (form.honorarios>0?` · Honorários ${form.honorarios}% incl.`:'');
 
-    addTitle('Parâmetros utilizados');
-    addRow('Valor original',fmtBRL(form.valorOriginal));
-    addRow('Período',fmtDate(form.dataInicial)+' a '+fmtDate(form.dataFinal)+' ('+r.meses+' meses)');
-    addRow('Índice',inome+(r.usouBCBReal?' (fatores reais BCB)':' (referência)'));
-    if(r.taxaEfetiva) addRow('Correção acumulada efetiva',r.taxaEfetiva.toFixed(4).replace('.',',')+' %',[22,163,74]);
-    addRow('Juros',form.tipoJuros+' a '+form.taxaJuros+'% a.m.');
-    addRow('Multa',form.multa+'%');
-    y+=4;
+  // Fonte info
+  const fi=document.getElementById('fonteInfo');
+  fi.innerHTML=r.usouBCB
+    ?`✅ <strong>Fatores reais do Banco Central</strong> — ${r.indiceNome} calculado com fatores mensais oficiais BCB/SGS`
+    :`⚠️ <strong>Taxa de referência</strong> — BCB não respondeu, usado taxa mensal estimada`;
+  fi.classList.remove('hidden');
 
-    addTitle('Composição do valor atualizado');
-    addRow('Valor corrigido',fmtBRL(r.valorCorrigido),[29,78,216]);
-    addRow('(+) Correção monetária',fmtBRL(r.correcaoMonetaria),[29,78,216]);
-    addRow('(+) Juros',fmtBRL(r.valorJuros),[180,83,9]);
-    addRow('(+) Multa',fmtBRL(r.valorMulta),[100,116,139]);
+  // Tabela parcelas
+  document.getElementById('tabelaParcelasTitle').textContent=`📋 Cálculo por parcela (${r.nParcelas})`;
+  const tbody=document.getElementById('tabelaParcelas');
+  tbody.innerHTML=r.parcelas.map(p=>
+    `<tr>
+      <td class="tdc" style="color:#94a3b8">${p.num}</td>
+      <td>${p.descricao||'–'}</td>
+      <td style="font-family:monospace;white-space:nowrap">${fmtDate(p.dataInicial)}</td>
+      <td class="tdr">${fmtBRL(p.valor)}</td>
+      <td class="tdr" style="font-family:monospace">${p.fatorCorrecao.toFixed(4)}</td>
+      <td class="tdr td-b">${fmtBRL(p.valorCorrigido)}</td>
+      <td class="tdr td-a">${fmtBRL(p.valorJuros)}</td>
+      <td class="tdr">${fmtBRL(p.valorMulta)}</td>
+      <td class="tdr td-bold td-g">${fmtBRL(p.totalParcela)}</td>
+    </tr>`
+  ).join('')+
+  `<tr class="row-tot">
+    <td colspan="3" style="text-align:right;color:#15803d;font-weight:700">SUBTOTAL</td>
+    <td class="tdr td-bold">${fmtBRL(r.totalOriginal)}</td>
+    <td></td>
+    <td class="tdr td-bold td-b">${fmtBRL(r.totalCorrigido)}</td>
+    <td class="tdr td-bold td-a">${fmtBRL(r.totalJuros)}</td>
+    <td class="tdr td-bold">${fmtBRL(r.totalMulta)}</td>
+    <td class="tdr td-bold td-g">${fmtBRL(r.totalDevido)}</td>
+  </tr>`+
+  (form.honorarios>0?
+  `<tr class="row-honor">
+    <td colspan="8" style="text-align:right;color:#b45309">Honorários (${form.honorarios}%)</td>
+    <td class="tdr" style="color:#b45309;font-weight:700">${fmtBRL(r.valorHonorarios)}</td>
+  </tr>
+  <tr class="row-tot">
+    <td colspan="8" style="text-align:right;color:#15803d;font-weight:800;font-size:13px">TOTAL FINAL</td>
+    <td class="tdr td-g td-bold" style="font-size:13px">${fmtBRL(r.totalFinal)}</td>
+  </tr>`:'');
 
-    doc.setFillColor(240,253,244);doc.roundedRect(M,y,W-2*M,14,3,3,'F');
-    doc.setFont('helvetica','bold');doc.setFontSize(10);doc.setTextColor(21,128,61);
-    doc.text('= TOTAL ATUALIZADO',M+4,y+9);
-    doc.setFontSize(12);doc.text(fmtBRL(r.totalAtualizado),W-M-4,y+9,{align:'right'});y+=20;
+  // Parâmetros
+  document.getElementById('reportParams').querySelector('tbody').innerHTML=[
+    ['Índice de correção',`${r.indiceNome}${r.usouBCB?' (fatores reais BCB)':' (referência)'}`],
+    ['Data final de correção',fmtDate(form.dataFinal)],
+    ['Tipo de juros',form.tipoJuros],
+    ['Taxa de juros',`${form.taxaJuros}% a.m.`],
+    ['Multa',`${form.multa}%`],
+    ['Honorários',`${form.honorarios}%`],
+    ['Fator de correção médio',r.fatorMedio.toFixed(6)],
+  ].map(([k,v])=>`<tr><td style="color:#64748b">${k}</td><td style="text-align:right;font-weight:600">${v}</td></tr>`).join('');
 
-    addTitle('Fórmula / Método');
-    doc.setFontSize(8);doc.setFont('helvetica','normal');doc.setTextColor(71,85,105);
-    const metodoTxt = r.usouBCBReal
-      ? `Vc = V0 x Pi(1 + fi/100) | Fatores reais mensais BCB serie ${INDICES_CFG[form.indice]?.sgs}`
-      : `Vc = V0 x (1 + i_mensal)^n | Taxa mensal de referencia`;
-    doc.text(metodoTxt,M,y,{maxWidth:W-2*M});y+=5;
-    doc.text('Total = '+fmtBRL(r.valorCorrigido)+' + '+fmtBRL(r.valorJuros)+' + '+fmtBRL(r.valorMulta)+' = '+fmtBRL(r.totalAtualizado),M,y,{maxWidth:W-2*M});y+=12;
-
-    if(y>220){doc.addPage();y=18;}
-    addTitle('Memória de cálculo ('+r.memoria.length+' períodos)');
-    doc.setFillColor(241,245,249);doc.rect(M,y,W-2*M,6,'F');
-    doc.setFontSize(8);doc.setFont('helvetica','bold');doc.setTextColor(100,116,139);
-    doc.text('#',M+2,y+4);doc.text('Período',M+12,y+4);doc.text('Fator',M+38,y+4);
-    doc.text('Correção',M+78,y+4);doc.text('Saldo',W-M-4,y+4,{align:'right'});y+=7;
-
-    doc.setFont('helvetica','normal');doc.setFontSize(8);
-    r.memoria.forEach((m,i)=>{
-      if(y>272){doc.addPage();y=18;}
-      if(i%2===0){doc.setFillColor(248,250,252);doc.rect(M,y-1,W-2*M,6,'F');}
-      doc.setTextColor(150,150,150);doc.text(String(i+1),M+2,y+4);
-      doc.setTextColor(71,85,105);doc.text(m.periodo,M+12,y+4);doc.text(m.fator,M+38,y+4);
-      doc.setTextColor(22,163,74);doc.text(fmtBRL(m.correcao),M+78,y+4);
-      doc.setTextColor(30,41,59);doc.text(fmtBRL(m.saldo),W-M-4,y+4,{align:'right'});
-      y+=6;
-    });
-
-    y+=10;if(y>258){doc.addPage();y=18;}
-    doc.setFontSize(7);doc.setTextColor(150,150,150);
-    doc.text('Aviso legal: Estimativas automatizadas. Consulte profissional responsavel antes de uso juridico ou financeiro. Taxas via API BCB.',M,y,{maxWidth:W-2*M});
-
-    doc.save('relatorio_atualizacao_monetaria.pdf');
-  } catch(e) {
-    alert('Erro ao gerar PDF: '+e.message);
-  }
-  btn.innerHTML='📥 Exportar relatório em PDF'; btn.disabled=false;
+  // Fórmula
+  document.getElementById('reportFormula').innerHTML=
+    `Para cada parcela i:<br>`+
+    (r.usouBCB
+      ?`Vc(i) = V(i) × Π(1 + fator_mensal_BCB(i)) — composição de fatores reais mensais`
+      :`Vc(i) = V(i) × (1 + taxa_mensal)^n — taxa mensal de referência`)+
+    `<br>Juros(i) = Vc(i) × [${form.tipoJuros==='simples'?'j × n':'(1+j)ⁿ - 1'}]<br>`+
+    `Multa(i) = Vc(i) × ${form.multa}%<br>`+
+    `Total(i) = Vc(i) + Juros(i) + Multa(i)<br>`+
+    `<div class="formula-total">Total geral = Σ Total(i) + Honorários = ${fmtBRL(r.totalDevido)} + ${fmtBRL(r.valorHonorarios)} = ${fmtBRL(r.totalFinal)}</div>`;
 }
 
-function restart() {
-  S.file=null;S.dadosDoc=null;S.form=null;S.resultado=null;
+// ══ EXPORT PDF ══
+async function exportPDF(){
+  const btn=document.getElementById('btnPDF');
+  btn.innerHTML='<span class="spin">⏳</span> Gerando PDF...';btn.disabled=true;
+  await new Promise(r=>setTimeout(r,300));
+  try{
+    const{jsPDF}=window.jspdf;
+    const doc=new jsPDF({orientation:'portrait',unit:'mm',format:'a4'});
+    const r=S.resultado,form=S.form;
+    const W=210,M=15,CW=W-2*M;
+
+    // Header
+    doc.setFillColor(30,58,95);doc.rect(0,0,W,32,'F');
+    doc.setTextColor(255,255,255);
+    doc.setFontSize(20);doc.setFont('helvetica','bold');doc.text('CorrigeMais',M,14);
+    doc.setFontSize(10);doc.setFont('helvetica','normal');doc.text('Relatório de Atualização Monetária',M,21);
+    doc.text(`${r.nParcelas} parcelas · ${r.indiceNome}${r.usouBCB?' (BCB real)':' (ref)'}`,M,27);
+    const now=new Date().toLocaleDateString('pt-BR');
+    doc.text(now,W-M,27,{align:'right'});
+
+    let y=42;
+    const addTitle=(t,color=[30,58,95])=>{
+      if(y>260){doc.addPage();y=18;}
+      doc.setFontSize(11);doc.setFont('helvetica','bold');doc.setTextColor(...color);
+      doc.text(t,M,y);y+=7;
+    };
+
+    // Resumo
+    addTitle('Resumo executivo');
+    doc.setFontSize(9);doc.setFont('helvetica','normal');
+    const resumo=[
+      ['Valor original total',fmtBRL(r.totalOriginal)],
+      ['Correção monetária',fmtBRL(r.totalCorrecao)],
+      ['Juros ('+form.taxaJuros+'% a.m. '+form.tipoJuros+')',fmtBRL(r.totalJuros)],
+      ['Multa ('+form.multa+'%)',fmtBRL(r.totalMulta)],
+    ];
+    resumo.forEach(([k,v])=>{
+      if(y>270){doc.addPage();y=18;}
+      doc.setTextColor(100,116,139);doc.text(k+':',M,y);
+      doc.setTextColor(30,41,59);doc.text(v,W-M,y,{align:'right'});y+=5.5;
+    });
+    if(form.honorarios>0){
+      doc.setTextColor(100,116,139);doc.text(`Honorários (${form.honorarios}%):`,M,y);
+      doc.setTextColor(180,83,9);doc.text(fmtBRL(r.valorHonorarios),W-M,y,{align:'right'});y+=5.5;
+    }
+    // Total box
+    y+=2;doc.setFillColor(240,253,244);doc.roundedRect(M,y,CW,14,3,3,'F');
+    doc.setFont('helvetica','bold');doc.setFontSize(11);doc.setTextColor(21,128,61);
+    doc.text('TOTAL FINAL',M+4,y+9);
+    doc.setFontSize(13);doc.text(fmtBRL(r.totalFinal),W-M-4,y+9,{align:'right'});y+=20;
+
+    // Tabela parcelas
+    addTitle('Cálculo por parcela');
+    // Header tabela
+    doc.setFillColor(241,245,249);doc.rect(M,y,CW,6,'F');
+    doc.setFontSize(7);doc.setFont('helvetica','bold');doc.setTextColor(100,116,139);
+    const cols=[M+1,M+4,M+34,M+56,M+80,M+101,M+121,M+138];
+    const heads=['#','Descrição','Data ini.','V. Original','Fator','V. Corrigido','Juros','Total'];
+    heads.forEach((h,i)=>doc.text(h,cols[i],y+4));
+    doc.text('Total',W-M-4,y+4,{align:'right'});y+=7;
+
+    doc.setFont('helvetica','normal');doc.setFontSize(7.5);
+    r.parcelas.forEach((p,i)=>{
+      if(y>270){doc.addPage();y=18;}
+      if(i%2===0){doc.setFillColor(248,250,252);doc.rect(M,y-1,CW,6,'F');}
+      doc.setTextColor(150,150,150);doc.text(String(p.num),cols[0],y+3.5);
+      doc.setTextColor(71,85,105);
+      const desc=p.descricao?p.descricao.substring(0,18):'–';
+      doc.text(desc,cols[1],y+3.5);
+      doc.text(fmtDate(p.dataInicial),cols[2],y+3.5);
+      doc.setTextColor(30,41,59);doc.text(fmtBRL(p.valor),cols[3]+18,y+3.5,{align:'right'});
+      doc.setTextColor(100,116,139);doc.text(p.fatorCorrecao.toFixed(4),cols[4],y+3.5);
+      doc.setTextColor(29,78,216);doc.text(fmtBRL(p.valorCorrigido),cols[5]+20,y+3.5,{align:'right'});
+      doc.setTextColor(180,83,9);doc.text(fmtBRL(p.valorJuros),cols[6]+17,y+3.5,{align:'right'});
+      doc.setTextColor(22,163,74);doc.text(fmtBRL(p.totalParcela),W-M-4,y+3.5,{align:'right'});
+      y+=6;
+    });
+    // Linha total
+    if(y>265){doc.addPage();y=18;}
+    doc.setFillColor(240,253,244);doc.rect(M,y,CW,7,'F');
+    doc.setFont('helvetica','bold');doc.setFontSize(8);doc.setTextColor(21,128,61);
+    doc.text('TOTAL',M+2,y+5);
+    doc.text(fmtBRL(r.totalOriginal),cols[3]+18,y+5,{align:'right'});
+    doc.setTextColor(29,78,216);doc.text(fmtBRL(r.totalCorrigido),cols[5]+20,y+5,{align:'right'});
+    doc.setTextColor(180,83,9);doc.text(fmtBRL(r.totalJuros),cols[6]+17,y+5,{align:'right'});
+    doc.setTextColor(22,163,74);doc.text(fmtBRL(r.totalDevido),W-M-4,y+5,{align:'right'});y+=12;
+
+    // Aviso legal
+    if(y>258){doc.addPage();y=18;}
+    doc.setFontSize(7);doc.setFont('helvetica','normal');doc.setTextColor(150,150,150);
+    doc.text('Aviso legal: Calculos gerados automaticamente por CorrigeMais. Devem ser conferidos por advogado ou perito antes de uso juridico.',M,y,{maxWidth:CW});
+    if(r.usouBCB){y+=4;doc.text('Fatores de correcao obtidos via API publica do Banco Central do Brasil (BCB/SGS).',M,y,{maxWidth:CW});}
+
+    doc.save('relatorio_atualizacao_monetaria.pdf');
+  }catch(e){alert('Erro ao gerar PDF: '+e.message);}
+  btn.innerHTML='📥 Exportar relatório em PDF';btn.disabled=false;
+}
+
+function restart(){
+  S.file=null;S.dadosDoc=null;S.parcelas=[];S.form=null;S.resultado=null;
   document.getElementById('fileInput').value='';
-  const z=document.getElementById('uploadZone');
-  z.className='uz';z.onclick=triggerUpload;
+  const z=document.getElementById('uploadZone');z.className='uz';z.onclick=triggerUpload;
   document.getElementById('uIdle').classList.remove('hidden');
   ['uLoad','uDone'].forEach(id=>document.getElementById(id).classList.add('hidden'));
-  document.getElementById('removeBtn').classList.add('hidden');
-  document.getElementById('previewCard').classList.add('hidden');
-  document.getElementById('btn0Next').classList.add('hidden');
-  document.getElementById('obsCard').classList.add('hidden');
-  document.getElementById('taxaFontInfo').classList.add('hidden');
+  ['removeBtn','previewCard','btn0Next'].forEach(id=>document.getElementById(id).classList.add('hidden'));
+  document.getElementById('uploadError').classList.add('hidden');
   goToStep(0);
 }
 
-// ══════════════════════════════════════════════
-// INIT
-// ══════════════════════════════════════════════
+// ══ INIT ══
 renderSteps(0);
-document.getElementById('f_dataFinal').value = new Date().toISOString().split('T')[0];
+document.getElementById('f_dataFinal').value=new Date().toISOString().split('T')[0];
 renderIndiceGrid('IPCA');
 initTaxas();
 </script>
